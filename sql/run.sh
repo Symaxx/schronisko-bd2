@@ -22,6 +22,7 @@ run() {
 case "${1:-setup}" in
     setup) run init.sql; run security.sql; run data.sql ;;
     test)  run test.sql ;;
+    test_use_case) run test_use_case.sql ;;
     reset) run reset.sql ;;
     query) shift; "$SQLCMD" -S localhost -U sa -P "$MSSQL_SA_PASSWORD" -C -I -d schronisko -Q "$*" ;;
     all)   run reset.sql; run init.sql; run security.sql; run data.sql; run test.sql ;;
