@@ -12,14 +12,21 @@ internal abstract class DialogBazowy : Form
     private readonly TableLayoutPanel _uklad = new() { Dock = DockStyle.Fill, ColumnCount = 1, RowCount = 2 };
     private readonly TableLayoutPanel _pola = new()
     {
-        Dock = DockStyle.Fill, ColumnCount = 2, Padding = new Padding(12, 12, 12, 4)
+        Dock = DockStyle.Fill,
+        ColumnCount = 2,
+        Padding = new Padding(12, 12, 12, 4)
     };
     private readonly FlowLayoutPanel _przyciski = new()
     {
-        Dock = DockStyle.Fill, FlowDirection = FlowDirection.RightToLeft, AutoSize = true, Padding = new Padding(8)
+        Dock = DockStyle.Fill,
+        FlowDirection = FlowDirection.RightToLeft,
+        AutoSize = true,
+        Padding = new Padding(8)
     };
     private readonly Button _zapisz = new() { Text = "Zapisz", AutoSize = true, MinimumSize = new Size(90, 30) };
     private readonly Button _anuluj = new() { Text = "Anuluj", AutoSize = true, MinimumSize = new Size(90, 30), DialogResult = DialogResult.Cancel };
+
+    private int _wysokoscPol;   // suma wysokości dodanych wierszy (liczona w Pole)
 
     protected DialogBazowy(string tytul, int szerokosc = 560)
     {
@@ -35,7 +42,7 @@ internal abstract class DialogBazowy : Form
         _pola.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
 
         _uklad.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
-        _uklad.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+        _uklad.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
         _uklad.RowStyles.Add(new RowStyle(SizeType.AutoSize));
         _uklad.Controls.Add(_pola, 0, 0);
         _uklad.Controls.Add(_przyciski, 0, 1);
@@ -68,8 +75,13 @@ internal abstract class DialogBazowy : Form
         }
         kontrolka.Margin = new Padding(3, 4, 3, 4);
 
-        _pola.Controls.Add(new Label { Text = etykieta, AutoSize = true, Margin = new Padding(3, 9, 14, 3) }, 0, wiersz);
+        var napis = new Label { Text = etykieta, AutoSize = true, Margin = new Padding(3, 9, 14, 3) };
+        _pola.Controls.Add(napis, 0, wiersz);
         _pola.Controls.Add(kontrolka, 1, wiersz);
+
+        var wysokoscKontrolki = Math.Max(kontrolka.PreferredSize.Height, kontrolka.MinimumSize.Height) + kontrolka.Margin.Vertical;
+        var wysokoscNapisu = napis.PreferredSize.Height + napis.Margin.Vertical;
+        _wysokoscPol += Math.Max(wysokoscKontrolki, wysokoscNapisu);
         return kontrolka;
     }
 
@@ -84,8 +96,7 @@ internal abstract class DialogBazowy : Form
     protected override void OnLoad(EventArgs e)
     {
         base.OnLoad(e);
-        // Wysokość dopasowana do zawartości (pola mogą się różnić między oknami).
-        var wysokosc = _uklad.GetPreferredSize(new Size(ClientSize.Width, 0)).Height;
+        var wysokosc = _wysokoscPol + _pola.Padding.Vertical + _przyciski.PreferredSize.Height + LogicalToDeviceUnits(8);
         ClientSize = new Size(ClientSize.Width, wysokosc);
         CenterToParent();
     }

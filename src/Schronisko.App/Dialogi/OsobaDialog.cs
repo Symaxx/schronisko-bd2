@@ -27,7 +27,7 @@ internal sealed class OsobaDialog : DialogBazowy
         _kontakt = Pole("Kontakt", new TextBox { MaxLength = 200 });
 
         if (edytowana is null)
-            _kod = Pole("Numer karty", new TextBox { MaxLength = OsobySerwis.MaksDlugoscKodu, UseSystemPasswordChar = true });
+            _kod = Pole("Kod karty (do logowania)", new TextBox { MaxLength = OsobySerwis.MaksDlugoscKodu, UseSystemPasswordChar = true });
         else
         {
             _imie.Text = edytowana.Imie;
