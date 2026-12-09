@@ -4,11 +4,11 @@ GO
 
 IF NOT EXISTS (SELECT 1 FROM dbo.Osoba)
     INSERT INTO dbo.Osoba (imie, nazwisko, rola, kontakt, kod_karty_hash) VALUES
-        (N'Anna',   N'Kowalska', N'Kierownik',   N'anna.kowalska@schronisko.local', N'HASH_KARTA_001'),
-        (N'Marek',  N'Nowak',    N'Pracownik',   N'marek.nowak@schronisko.local',    N'HASH_KARTA_002'),
-        (N'Zofia',  N'Zielinska',N'Pracownik',   N'zofia.zielinska@schronisko.local',N'HASH_KARTA_003'),
-        (N'Jan',    N'Wisniewski',N'Wolontariusz',N'jan.wisniewski@schronisko.local',N'HASH_KARTA_101'),
-        (N'Kasia',  N'Wojcik',   N'Wolontariusz',N'kasia.wojcik@schronisko.local',   N'HASH_KARTA_102');
+        (N'Anna',   N'Kowalska',   N'Kierownik',    N'anna.kowalska@schronisko.local',   N'HASH_KARTA_000'),
+        (N'Marek',  N'Nowak',      N'Pracownik',    N'marek.nowak@schronisko.local',     N'HASH_KARTA_010'),
+        (N'Zofia',  N'Zielinska',  N'Pracownik',    N'zofia.zielinska@schronisko.local', N'HASH_KARTA_011'),
+        (N'Jan',    N'Wisniewski', N'Wolontariusz', N'jan.wisniewski@schronisko.local',  N'HASH_KARTA_100'),
+        (N'Kasia',  N'Wojcik',     N'Wolontariusz', N'kasia.wojcik@schronisko.local',    N'HASH_KARTA_101');
 GO
 
 IF NOT EXISTS (SELECT 1 FROM dbo.Zwierze)

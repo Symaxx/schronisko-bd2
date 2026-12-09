@@ -147,8 +147,6 @@ GRANT EXECUTE ON dbo.usp_UstawAktywnoscOsoby TO rola_aplikacji;
 GRANT EXECUTE ON dbo.usp_AnonimizujOsobe     TO rola_aplikacji;
 GO
 
--- DANE DEMO: zamiana placeholderów HASH_KARTA_xxx z data.sql na prawdziwe hasze kodów KARTAxxx
--- (kody do logowania: KARTA001 kierownik, KARTA002/KARTA003 pracownicy, KARTA101/KARTA102 wolontariusze).
 UPDATE dbo.Osoba
 SET kod_karty_hash = CONVERT(VARCHAR(64),
         HASHBYTES('SHA2_256', CONVERT(VARCHAR(100), REPLACE(kod_karty_hash, N'HASH_KARTA_', N'KARTA'))), 2)
