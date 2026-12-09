@@ -96,9 +96,9 @@ dotnet run --project src/Schronisko.App
 
 | Numer karty | Rola |
 |---|---|
-| `KARTA001` | Kierownik |
-| `KARTA002`, `KARTA003` | Pracownik |
-| `KARTA101`, `KARTA102` | Wolontariusz |
+| `KARTA000` | Kierownik |
+| `KARTA010`, `KARTA011` | Pracownik |
+| `KARTA100`, `KARTA101` | Wolontariusz |
 
 ### Dostęp z innych komputerów
 
