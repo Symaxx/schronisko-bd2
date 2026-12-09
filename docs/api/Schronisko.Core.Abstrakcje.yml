@@ -1,0 +1,94 @@
+### YamlMime:ManagedReference
+items:
+- uid: Schronisko.Core.Abstrakcje
+  commentId: N:Schronisko.Core.Abstrakcje
+  id: Schronisko.Core.Abstrakcje
+  children:
+  - Schronisko.Core.Abstrakcje.IOsobaRepozytorium
+  - Schronisko.Core.Abstrakcje.IWizytaRepozytorium
+  - Schronisko.Core.Abstrakcje.IZadanieRepozytorium
+  - Schronisko.Core.Abstrakcje.IZasobRepozytorium
+  - Schronisko.Core.Abstrakcje.IZegar
+  - Schronisko.Core.Abstrakcje.IZwierzeRepozytorium
+  - Schronisko.Core.Abstrakcje.SystemowyZegar
+  langs:
+  - csharp
+  - vb
+  name: Schronisko.Core.Abstrakcje
+  nameWithType: Schronisko.Core.Abstrakcje
+  fullName: Schronisko.Core.Abstrakcje
+  type: Namespace
+  assemblies:
+  - Schronisko.Core
+references:
+- uid: Schronisko.Core.Abstrakcje.IOsobaRepozytorium
+  commentId: T:Schronisko.Core.Abstrakcje.IOsobaRepozytorium
+  parent: Schronisko.Core.Abstrakcje
+  href: Schronisko.Core.Abstrakcje.IOsobaRepozytorium.html
+  name: IOsobaRepozytorium
+  nameWithType: IOsobaRepozytorium
+  fullName: Schronisko.Core.Abstrakcje.IOsobaRepozytorium
+- uid: Schronisko.Core.Abstrakcje.IZwierzeRepozytorium
+  commentId: T:Schronisko.Core.Abstrakcje.IZwierzeRepozytorium
+  parent: Schronisko.Core.Abstrakcje
+  href: Schronisko.Core.Abstrakcje.IZwierzeRepozytorium.html
+  name: IZwierzeRepozytorium
+  nameWithType: IZwierzeRepozytorium
+  fullName: Schronisko.Core.Abstrakcje.IZwierzeRepozytorium
+- uid: Schronisko.Core.Abstrakcje.IWizytaRepozytorium
+  commentId: T:Schronisko.Core.Abstrakcje.IWizytaRepozytorium
+  parent: Schronisko.Core.Abstrakcje
+  href: Schronisko.Core.Abstrakcje.IWizytaRepozytorium.html
+  name: IWizytaRepozytorium
+  nameWithType: IWizytaRepozytorium
+  fullName: Schronisko.Core.Abstrakcje.IWizytaRepozytorium
+- uid: Schronisko.Core.Abstrakcje.IZadanieRepozytorium
+  commentId: T:Schronisko.Core.Abstrakcje.IZadanieRepozytorium
+  parent: Schronisko.Core.Abstrakcje
+  href: Schronisko.Core.Abstrakcje.IZadanieRepozytorium.html
+  name: IZadanieRepozytorium
+  nameWithType: IZadanieRepozytorium
+  fullName: Schronisko.Core.Abstrakcje.IZadanieRepozytorium
+- uid: Schronisko.Core.Abstrakcje.IZasobRepozytorium
+  commentId: T:Schronisko.Core.Abstrakcje.IZasobRepozytorium
+  parent: Schronisko.Core.Abstrakcje
+  href: Schronisko.Core.Abstrakcje.IZasobRepozytorium.html
+  name: IZasobRepozytorium
+  nameWithType: IZasobRepozytorium
+  fullName: Schronisko.Core.Abstrakcje.IZasobRepozytorium
+- uid: Schronisko.Core.Abstrakcje.IZegar
+  commentId: T:Schronisko.Core.Abstrakcje.IZegar
+  parent: Schronisko.Core.Abstrakcje
+  href: Schronisko.Core.Abstrakcje.IZegar.html
+  name: IZegar
+  nameWithType: IZegar
+  fullName: Schronisko.Core.Abstrakcje.IZegar
+- uid: Schronisko.Core.Abstrakcje.SystemowyZegar
+  commentId: T:Schronisko.Core.Abstrakcje.SystemowyZegar
+  href: Schronisko.Core.Abstrakcje.SystemowyZegar.html
+  name: SystemowyZegar
+  nameWithType: SystemowyZegar
+  fullName: Schronisko.Core.Abstrakcje.SystemowyZegar
+- uid: Schronisko.Core.Abstrakcje
+  commentId: N:Schronisko.Core.Abstrakcje
+  name: Schronisko.Core.Abstrakcje
+  nameWithType: Schronisko.Core.Abstrakcje
+  fullName: Schronisko.Core.Abstrakcje
+  spec.csharp:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Abstrakcje
+    name: Abstrakcje
+  spec.vb:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Abstrakcje
+    name: Abstrakcje

@@ -1,0 +1,329 @@
+### YamlMime:ManagedReference
+items:
+- uid: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  commentId: T:Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  id: Uprawnienie
+  parent: Schronisko.Core.Bezpieczenstwo
+  children:
+  - Schronisko.Core.Bezpieczenstwo.Uprawnienie.EdycjaZwierzat
+  - Schronisko.Core.Bezpieczenstwo.Uprawnienie.PlanowanieWizyt
+  - Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzegladWizyt
+  - Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzegladWszystkichZadan
+  - Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzegladZasobow
+  - Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzegladZwierzat
+  - Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzypisywanieZadan
+  - Schronisko.Core.Bezpieczenstwo.Uprawnienie.WykonywanieZadan
+  - Schronisko.Core.Bezpieczenstwo.Uprawnienie.ZarzadzanieOsobami
+  - Schronisko.Core.Bezpieczenstwo.Uprawnienie.ZarzadzanieZasobami
+  langs:
+  - csharp
+  - vb
+  name: Uprawnienie
+  nameWithType: Uprawnienie
+  fullName: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  type: Enum
+  source:
+    remote:
+      path: src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: Uprawnienie
+    path: ../src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+    startLine: 4
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Bezpieczenstwo
+  syntax:
+    content: public enum Uprawnienie
+    content.vb: Public Enum Uprawnienie
+- uid: Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzegladZwierzat
+  commentId: F:Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzegladZwierzat
+  id: PrzegladZwierzat
+  parent: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  langs:
+  - csharp
+  - vb
+  name: PrzegladZwierzat
+  nameWithType: Uprawnienie.PrzegladZwierzat
+  fullName: Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzegladZwierzat
+  type: Field
+  source:
+    remote:
+      path: src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: PrzegladZwierzat
+    path: ../src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+    startLine: 6
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Bezpieczenstwo
+  syntax:
+    content: PrzegladZwierzat = 0
+    return:
+      type: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+- uid: Schronisko.Core.Bezpieczenstwo.Uprawnienie.EdycjaZwierzat
+  commentId: F:Schronisko.Core.Bezpieczenstwo.Uprawnienie.EdycjaZwierzat
+  id: EdycjaZwierzat
+  parent: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  langs:
+  - csharp
+  - vb
+  name: EdycjaZwierzat
+  nameWithType: Uprawnienie.EdycjaZwierzat
+  fullName: Schronisko.Core.Bezpieczenstwo.Uprawnienie.EdycjaZwierzat
+  type: Field
+  source:
+    remote:
+      path: src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: EdycjaZwierzat
+    path: ../src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+    startLine: 7
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Bezpieczenstwo
+  syntax:
+    content: EdycjaZwierzat = 1
+    return:
+      type: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+- uid: Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzegladWizyt
+  commentId: F:Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzegladWizyt
+  id: PrzegladWizyt
+  parent: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  langs:
+  - csharp
+  - vb
+  name: PrzegladWizyt
+  nameWithType: Uprawnienie.PrzegladWizyt
+  fullName: Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzegladWizyt
+  type: Field
+  source:
+    remote:
+      path: src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: PrzegladWizyt
+    path: ../src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+    startLine: 8
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Bezpieczenstwo
+  syntax:
+    content: PrzegladWizyt = 2
+    return:
+      type: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+- uid: Schronisko.Core.Bezpieczenstwo.Uprawnienie.PlanowanieWizyt
+  commentId: F:Schronisko.Core.Bezpieczenstwo.Uprawnienie.PlanowanieWizyt
+  id: PlanowanieWizyt
+  parent: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  langs:
+  - csharp
+  - vb
+  name: PlanowanieWizyt
+  nameWithType: Uprawnienie.PlanowanieWizyt
+  fullName: Schronisko.Core.Bezpieczenstwo.Uprawnienie.PlanowanieWizyt
+  type: Field
+  source:
+    remote:
+      path: src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: PlanowanieWizyt
+    path: ../src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+    startLine: 9
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Bezpieczenstwo
+  syntax:
+    content: PlanowanieWizyt = 3
+    return:
+      type: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+- uid: Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzegladWszystkichZadan
+  commentId: F:Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzegladWszystkichZadan
+  id: PrzegladWszystkichZadan
+  parent: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  langs:
+  - csharp
+  - vb
+  name: PrzegladWszystkichZadan
+  nameWithType: Uprawnienie.PrzegladWszystkichZadan
+  fullName: Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzegladWszystkichZadan
+  type: Field
+  source:
+    remote:
+      path: src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: PrzegladWszystkichZadan
+    path: ../src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+    startLine: 10
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Bezpieczenstwo
+  syntax:
+    content: PrzegladWszystkichZadan = 4
+    return:
+      type: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+- uid: Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzypisywanieZadan
+  commentId: F:Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzypisywanieZadan
+  id: PrzypisywanieZadan
+  parent: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  langs:
+  - csharp
+  - vb
+  name: PrzypisywanieZadan
+  nameWithType: Uprawnienie.PrzypisywanieZadan
+  fullName: Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzypisywanieZadan
+  type: Field
+  source:
+    remote:
+      path: src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: PrzypisywanieZadan
+    path: ../src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+    startLine: 11
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Bezpieczenstwo
+  syntax:
+    content: PrzypisywanieZadan = 5
+    return:
+      type: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+- uid: Schronisko.Core.Bezpieczenstwo.Uprawnienie.WykonywanieZadan
+  commentId: F:Schronisko.Core.Bezpieczenstwo.Uprawnienie.WykonywanieZadan
+  id: WykonywanieZadan
+  parent: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  langs:
+  - csharp
+  - vb
+  name: WykonywanieZadan
+  nameWithType: Uprawnienie.WykonywanieZadan
+  fullName: Schronisko.Core.Bezpieczenstwo.Uprawnienie.WykonywanieZadan
+  type: Field
+  source:
+    remote:
+      path: src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: WykonywanieZadan
+    path: ../src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+    startLine: 12
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Bezpieczenstwo
+  syntax:
+    content: WykonywanieZadan = 6
+    return:
+      type: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+- uid: Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzegladZasobow
+  commentId: F:Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzegladZasobow
+  id: PrzegladZasobow
+  parent: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  langs:
+  - csharp
+  - vb
+  name: PrzegladZasobow
+  nameWithType: Uprawnienie.PrzegladZasobow
+  fullName: Schronisko.Core.Bezpieczenstwo.Uprawnienie.PrzegladZasobow
+  type: Field
+  source:
+    remote:
+      path: src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: PrzegladZasobow
+    path: ../src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+    startLine: 13
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Bezpieczenstwo
+  syntax:
+    content: PrzegladZasobow = 7
+    return:
+      type: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+- uid: Schronisko.Core.Bezpieczenstwo.Uprawnienie.ZarzadzanieZasobami
+  commentId: F:Schronisko.Core.Bezpieczenstwo.Uprawnienie.ZarzadzanieZasobami
+  id: ZarzadzanieZasobami
+  parent: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  langs:
+  - csharp
+  - vb
+  name: ZarzadzanieZasobami
+  nameWithType: Uprawnienie.ZarzadzanieZasobami
+  fullName: Schronisko.Core.Bezpieczenstwo.Uprawnienie.ZarzadzanieZasobami
+  type: Field
+  source:
+    remote:
+      path: src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: ZarzadzanieZasobami
+    path: ../src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+    startLine: 14
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Bezpieczenstwo
+  syntax:
+    content: ZarzadzanieZasobami = 8
+    return:
+      type: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+- uid: Schronisko.Core.Bezpieczenstwo.Uprawnienie.ZarzadzanieOsobami
+  commentId: F:Schronisko.Core.Bezpieczenstwo.Uprawnienie.ZarzadzanieOsobami
+  id: ZarzadzanieOsobami
+  parent: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  langs:
+  - csharp
+  - vb
+  name: ZarzadzanieOsobami
+  nameWithType: Uprawnienie.ZarzadzanieOsobami
+  fullName: Schronisko.Core.Bezpieczenstwo.Uprawnienie.ZarzadzanieOsobami
+  type: Field
+  source:
+    remote:
+      path: src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: ZarzadzanieOsobami
+    path: ../src/Schronisko.Core/Bezpieczenstwo/Uprawnienia.cs
+    startLine: 15
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Bezpieczenstwo
+  syntax:
+    content: ZarzadzanieOsobami = 9
+    return:
+      type: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+references:
+- uid: Schronisko.Core.Bezpieczenstwo
+  commentId: N:Schronisko.Core.Bezpieczenstwo
+  name: Schronisko.Core.Bezpieczenstwo
+  nameWithType: Schronisko.Core.Bezpieczenstwo
+  fullName: Schronisko.Core.Bezpieczenstwo
+  spec.csharp:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Bezpieczenstwo
+    name: Bezpieczenstwo
+  spec.vb:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Bezpieczenstwo
+    name: Bezpieczenstwo
+- uid: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  commentId: T:Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  parent: Schronisko.Core.Bezpieczenstwo
+  href: Schronisko.Core.Bezpieczenstwo.Uprawnienie.html
+  name: Uprawnienie
+  nameWithType: Uprawnienie
+  fullName: Schronisko.Core.Bezpieczenstwo.Uprawnienie

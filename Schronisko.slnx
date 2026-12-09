@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Schronisko.Core/Schronisko.Core.csproj" />
+    <Project Path="src/Schronisko.Data/Schronisko.Data.csproj" />
+    <Project Path="src/Schronisko.App/Schronisko.App.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Schronisko.Core.Tests/Schronisko.Core.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,534 @@
+### YamlMime:ManagedReference
+items:
+- uid: Schronisko.Data.SqlPolaczenieFactory
+  commentId: T:Schronisko.Data.SqlPolaczenieFactory
+  id: SqlPolaczenieFactory
+  parent: Schronisko.Data
+  children:
+  - Schronisko.Data.SqlPolaczenieFactory.#ctor(System.String)
+  - Schronisko.Data.SqlPolaczenieFactory.OtworzAsync(System.Threading.CancellationToken)
+  langs:
+  - csharp
+  - vb
+  name: SqlPolaczenieFactory
+  nameWithType: SqlPolaczenieFactory
+  fullName: Schronisko.Data.SqlPolaczenieFactory
+  type: Class
+  source:
+    remote:
+      path: src/Schronisko.Data/PolaczenieFactory.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: SqlPolaczenieFactory
+    path: ../src/Schronisko.Data/PolaczenieFactory.cs
+    startLine: 9
+  assemblies:
+  - Schronisko.Data
+  namespace: Schronisko.Data
+  syntax:
+    content: 'public sealed class SqlPolaczenieFactory : IPolaczenieFactory'
+    content.vb: Public NotInheritable Class SqlPolaczenieFactory Implements IPolaczenieFactory
+  inheritance:
+  - System.Object
+  implements:
+  - Schronisko.Data.IPolaczenieFactory
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: Schronisko.Data.SqlPolaczenieFactory.#ctor(System.String)
+  commentId: M:Schronisko.Data.SqlPolaczenieFactory.#ctor(System.String)
+  id: '#ctor(System.String)'
+  parent: Schronisko.Data.SqlPolaczenieFactory
+  langs:
+  - csharp
+  - vb
+  name: SqlPolaczenieFactory(string)
+  nameWithType: SqlPolaczenieFactory.SqlPolaczenieFactory(string)
+  fullName: Schronisko.Data.SqlPolaczenieFactory.SqlPolaczenieFactory(string)
+  type: Constructor
+  source:
+    remote:
+      path: src/Schronisko.Data/PolaczenieFactory.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: .ctor
+    path: ../src/Schronisko.Data/PolaczenieFactory.cs
+    startLine: 13
+  assemblies:
+  - Schronisko.Data
+  namespace: Schronisko.Data
+  syntax:
+    content: public SqlPolaczenieFactory(string connectionString)
+    parameters:
+    - id: connectionString
+      type: System.String
+    content.vb: Public Sub New(connectionString As String)
+  overload: Schronisko.Data.SqlPolaczenieFactory.#ctor*
+  nameWithType.vb: SqlPolaczenieFactory.New(String)
+  fullName.vb: Schronisko.Data.SqlPolaczenieFactory.New(String)
+  name.vb: New(String)
+- uid: Schronisko.Data.SqlPolaczenieFactory.OtworzAsync(System.Threading.CancellationToken)
+  commentId: M:Schronisko.Data.SqlPolaczenieFactory.OtworzAsync(System.Threading.CancellationToken)
+  id: OtworzAsync(System.Threading.CancellationToken)
+  parent: Schronisko.Data.SqlPolaczenieFactory
+  langs:
+  - csharp
+  - vb
+  name: OtworzAsync(CancellationToken)
+  nameWithType: SqlPolaczenieFactory.OtworzAsync(CancellationToken)
+  fullName: Schronisko.Data.SqlPolaczenieFactory.OtworzAsync(System.Threading.CancellationToken)
+  type: Method
+  source:
+    remote:
+      path: src/Schronisko.Data/PolaczenieFactory.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: OtworzAsync
+    path: ../src/Schronisko.Data/PolaczenieFactory.cs
+    startLine: 20
+  assemblies:
+  - Schronisko.Data
+  namespace: Schronisko.Data
+  example: []
+  syntax:
+    content: public Task<SqlConnection> OtworzAsync(CancellationToken ct = default)
+    parameters:
+    - id: ct
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{Microsoft.Data.SqlClient.SqlConnection}
+    content.vb: Public Function OtworzAsync(ct As CancellationToken = Nothing) As Task(Of SqlConnection)
+  overload: Schronisko.Data.SqlPolaczenieFactory.OtworzAsync*
+  implements:
+  - Schronisko.Data.IPolaczenieFactory.OtworzAsync(System.Threading.CancellationToken)
+references:
+- uid: Schronisko.Data
+  commentId: N:Schronisko.Data
+  name: Schronisko.Data
+  nameWithType: Schronisko.Data
+  fullName: Schronisko.Data
+  spec.csharp:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Data
+    name: Data
+  spec.vb:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Data
+    name: Data
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: Schronisko.Data.IPolaczenieFactory
+  commentId: T:Schronisko.Data.IPolaczenieFactory
+  parent: Schronisko.Data
+  href: Schronisko.Data.IPolaczenieFactory.html
+  name: IPolaczenieFactory
+  nameWithType: IPolaczenieFactory
+  fullName: Schronisko.Data.IPolaczenieFactory
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Schronisko.Data.SqlPolaczenieFactory.#ctor*
+  commentId: Overload:Schronisko.Data.SqlPolaczenieFactory.#ctor
+  href: Schronisko.Data.SqlPolaczenieFactory.html#Schronisko_Data_SqlPolaczenieFactory__ctor_System_String_
+  name: SqlPolaczenieFactory
+  nameWithType: SqlPolaczenieFactory.SqlPolaczenieFactory
+  fullName: Schronisko.Data.SqlPolaczenieFactory.SqlPolaczenieFactory
+  nameWithType.vb: SqlPolaczenieFactory.New
+  fullName.vb: Schronisko.Data.SqlPolaczenieFactory.New
+  name.vb: New
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Schronisko.Data.SqlPolaczenieFactory.OtworzAsync*
+  commentId: Overload:Schronisko.Data.SqlPolaczenieFactory.OtworzAsync
+  href: Schronisko.Data.SqlPolaczenieFactory.html#Schronisko_Data_SqlPolaczenieFactory_OtworzAsync_System_Threading_CancellationToken_
+  name: OtworzAsync
+  nameWithType: SqlPolaczenieFactory.OtworzAsync
+  fullName: Schronisko.Data.SqlPolaczenieFactory.OtworzAsync
+- uid: Schronisko.Data.IPolaczenieFactory.OtworzAsync(System.Threading.CancellationToken)
+  commentId: M:Schronisko.Data.IPolaczenieFactory.OtworzAsync(System.Threading.CancellationToken)
+  parent: Schronisko.Data.IPolaczenieFactory
+  isExternal: true
+  href: Schronisko.Data.IPolaczenieFactory.html#Schronisko_Data_IPolaczenieFactory_OtworzAsync_System_Threading_CancellationToken_
+  name: OtworzAsync(CancellationToken)
+  nameWithType: IPolaczenieFactory.OtworzAsync(CancellationToken)
+  fullName: Schronisko.Data.IPolaczenieFactory.OtworzAsync(System.Threading.CancellationToken)
+  spec.csharp:
+  - uid: Schronisko.Data.IPolaczenieFactory.OtworzAsync(System.Threading.CancellationToken)
+    name: OtworzAsync
+    href: Schronisko.Data.IPolaczenieFactory.html#Schronisko_Data_IPolaczenieFactory_OtworzAsync_System_Threading_CancellationToken_
+  - name: (
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: )
+  spec.vb:
+  - uid: Schronisko.Data.IPolaczenieFactory.OtworzAsync(System.Threading.CancellationToken)
+    name: OtworzAsync
+    href: Schronisko.Data.IPolaczenieFactory.html#Schronisko_Data_IPolaczenieFactory_OtworzAsync_System_Threading_CancellationToken_
+  - name: (
+  - uid: System.Threading.CancellationToken
+    name: CancellationToken
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  - name: )
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading.Tasks.Task{Microsoft.Data.SqlClient.SqlConnection}
+  commentId: T:System.Threading.Tasks.Task{Microsoft.Data.SqlClient.SqlConnection}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<SqlConnection>
+  nameWithType: Task<SqlConnection>
+  fullName: System.Threading.Tasks.Task<Microsoft.Data.SqlClient.SqlConnection>
+  nameWithType.vb: Task(Of SqlConnection)
+  fullName.vb: System.Threading.Tasks.Task(Of Microsoft.Data.SqlClient.SqlConnection)
+  name.vb: Task(Of SqlConnection)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: Microsoft.Data.SqlClient.SqlConnection
+    name: SqlConnection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.data.sqlclient.sqlconnection
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Microsoft.Data.SqlClient.SqlConnection
+    name: SqlConnection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.data.sqlclient.sqlconnection
+  - name: )
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks

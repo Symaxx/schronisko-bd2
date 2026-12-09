@@ -1,0 +1,58 @@
+### YamlMime:ManagedReference
+items:
+- uid: Schronisko.Core.Serwisy
+  commentId: N:Schronisko.Core.Serwisy
+  id: Schronisko.Core.Serwisy
+  children:
+  - Schronisko.Core.Serwisy.OsobySerwis
+  - Schronisko.Core.Serwisy.UwierzytelnianieSerwis
+  - Schronisko.Core.Serwisy.WizytaSerwis
+  - Schronisko.Core.Serwisy.ZadanieSerwis
+  - Schronisko.Core.Serwisy.ZasobSerwis
+  - Schronisko.Core.Serwisy.ZwierzeSerwis
+  langs:
+  - csharp
+  - vb
+  name: Schronisko.Core.Serwisy
+  nameWithType: Schronisko.Core.Serwisy
+  fullName: Schronisko.Core.Serwisy
+  type: Namespace
+  assemblies:
+  - Schronisko.Core
+references:
+- uid: Schronisko.Core.Serwisy.OsobySerwis
+  commentId: T:Schronisko.Core.Serwisy.OsobySerwis
+  href: Schronisko.Core.Serwisy.OsobySerwis.html
+  name: OsobySerwis
+  nameWithType: OsobySerwis
+  fullName: Schronisko.Core.Serwisy.OsobySerwis
+- uid: Schronisko.Core.Serwisy.UwierzytelnianieSerwis
+  commentId: T:Schronisko.Core.Serwisy.UwierzytelnianieSerwis
+  href: Schronisko.Core.Serwisy.UwierzytelnianieSerwis.html
+  name: UwierzytelnianieSerwis
+  nameWithType: UwierzytelnianieSerwis
+  fullName: Schronisko.Core.Serwisy.UwierzytelnianieSerwis
+- uid: Schronisko.Core.Serwisy.WizytaSerwis
+  commentId: T:Schronisko.Core.Serwisy.WizytaSerwis
+  href: Schronisko.Core.Serwisy.WizytaSerwis.html
+  name: WizytaSerwis
+  nameWithType: WizytaSerwis
+  fullName: Schronisko.Core.Serwisy.WizytaSerwis
+- uid: Schronisko.Core.Serwisy.ZadanieSerwis
+  commentId: T:Schronisko.Core.Serwisy.ZadanieSerwis
+  href: Schronisko.Core.Serwisy.ZadanieSerwis.html
+  name: ZadanieSerwis
+  nameWithType: ZadanieSerwis
+  fullName: Schronisko.Core.Serwisy.ZadanieSerwis
+- uid: Schronisko.Core.Serwisy.ZasobSerwis
+  commentId: T:Schronisko.Core.Serwisy.ZasobSerwis
+  href: Schronisko.Core.Serwisy.ZasobSerwis.html
+  name: ZasobSerwis
+  nameWithType: ZasobSerwis
+  fullName: Schronisko.Core.Serwisy.ZasobSerwis
+- uid: Schronisko.Core.Serwisy.ZwierzeSerwis
+  commentId: T:Schronisko.Core.Serwisy.ZwierzeSerwis
+  href: Schronisko.Core.Serwisy.ZwierzeSerwis.html
+  name: ZwierzeSerwis
+  nameWithType: ZwierzeSerwis
+  fullName: Schronisko.Core.Serwisy.ZwierzeSerwis

@@ -1,1 +1,7 @@
 .env
+appsettings.local.json
+[Bb]in/
+[Oo]bj/
+
+.vs
+.vscode

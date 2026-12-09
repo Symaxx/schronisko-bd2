@@ -1,0 +1,658 @@
+### YamlMime:ManagedReference
+items:
+- uid: Schronisko.Core.Domena.NoweZadanie
+  commentId: T:Schronisko.Core.Domena.NoweZadanie
+  id: NoweZadanie
+  parent: Schronisko.Core.Domena
+  children:
+  - Schronisko.Core.Domena.NoweZadanie.#ctor(System.Int32,System.Nullable{System.Int32},Schronisko.Core.Domena.TypZadania,System.DateTime,System.String)
+  - Schronisko.Core.Domena.NoweZadanie.IdZwierzecia
+  - Schronisko.Core.Domena.NoweZadanie.Notatka
+  - Schronisko.Core.Domena.NoweZadanie.PrzypisanyWolontariuszId
+  - Schronisko.Core.Domena.NoweZadanie.TerminPlanowany
+  - Schronisko.Core.Domena.NoweZadanie.Typ
+  langs:
+  - csharp
+  - vb
+  name: NoweZadanie
+  nameWithType: NoweZadanie
+  fullName: Schronisko.Core.Domena.NoweZadanie
+  type: Class
+  source:
+    remote:
+      path: src/Schronisko.Core/Domena/Modele.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: NoweZadanie
+    path: ../src/Schronisko.Core/Domena/Modele.cs
+    startLine: 52
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Domena
+  syntax:
+    content: 'public sealed record NoweZadanie : IEquatable<NoweZadanie>'
+    content.vb: Public NotInheritable Class NoweZadanie Implements IEquatable(Of NoweZadanie)
+  inheritance:
+  - System.Object
+  implements:
+  - System.IEquatable{Schronisko.Core.Domena.NoweZadanie}
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: Schronisko.Core.Domena.NoweZadanie.#ctor(System.Int32,System.Nullable{System.Int32},Schronisko.Core.Domena.TypZadania,System.DateTime,System.String)
+  commentId: M:Schronisko.Core.Domena.NoweZadanie.#ctor(System.Int32,System.Nullable{System.Int32},Schronisko.Core.Domena.TypZadania,System.DateTime,System.String)
+  id: '#ctor(System.Int32,System.Nullable{System.Int32},Schronisko.Core.Domena.TypZadania,System.DateTime,System.String)'
+  parent: Schronisko.Core.Domena.NoweZadanie
+  langs:
+  - csharp
+  - vb
+  name: NoweZadanie(int, int?, TypZadania, DateTime, string?)
+  nameWithType: NoweZadanie.NoweZadanie(int, int?, TypZadania, DateTime, string?)
+  fullName: Schronisko.Core.Domena.NoweZadanie.NoweZadanie(int, int?, Schronisko.Core.Domena.TypZadania, System.DateTime, string?)
+  type: Constructor
+  source:
+    remote:
+      path: src/Schronisko.Core/Domena/Modele.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: .ctor
+    path: ../src/Schronisko.Core/Domena/Modele.cs
+    startLine: 52
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Domena
+  syntax:
+    content: public NoweZadanie(int IdZwierzecia, int? PrzypisanyWolontariuszId, TypZadania Typ, DateTime TerminPlanowany, string? Notatka)
+    parameters:
+    - id: IdZwierzecia
+      type: System.Int32
+    - id: PrzypisanyWolontariuszId
+      type: System.Nullable{System.Int32}
+    - id: Typ
+      type: Schronisko.Core.Domena.TypZadania
+    - id: TerminPlanowany
+      type: System.DateTime
+    - id: Notatka
+      type: System.String
+    content.vb: Public Sub New(IdZwierzecia As Integer, PrzypisanyWolontariuszId As Integer?, Typ As TypZadania, TerminPlanowany As Date, Notatka As String)
+  overload: Schronisko.Core.Domena.NoweZadanie.#ctor*
+  nameWithType.vb: NoweZadanie.New(Integer, Integer?, TypZadania, Date, String)
+  fullName.vb: Schronisko.Core.Domena.NoweZadanie.New(Integer, Integer?, Schronisko.Core.Domena.TypZadania, Date, String)
+  name.vb: New(Integer, Integer?, TypZadania, Date, String)
+- uid: Schronisko.Core.Domena.NoweZadanie.IdZwierzecia
+  commentId: P:Schronisko.Core.Domena.NoweZadanie.IdZwierzecia
+  id: IdZwierzecia
+  parent: Schronisko.Core.Domena.NoweZadanie
+  langs:
+  - csharp
+  - vb
+  name: IdZwierzecia
+  nameWithType: NoweZadanie.IdZwierzecia
+  fullName: Schronisko.Core.Domena.NoweZadanie.IdZwierzecia
+  type: Property
+  source:
+    remote:
+      path: src/Schronisko.Core/Domena/Modele.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: IdZwierzecia
+    path: ../src/Schronisko.Core/Domena/Modele.cs
+    startLine: 53
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Domena
+  syntax:
+    content: public int IdZwierzecia { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property IdZwierzecia As Integer
+  overload: Schronisko.Core.Domena.NoweZadanie.IdZwierzecia*
+- uid: Schronisko.Core.Domena.NoweZadanie.PrzypisanyWolontariuszId
+  commentId: P:Schronisko.Core.Domena.NoweZadanie.PrzypisanyWolontariuszId
+  id: PrzypisanyWolontariuszId
+  parent: Schronisko.Core.Domena.NoweZadanie
+  langs:
+  - csharp
+  - vb
+  name: PrzypisanyWolontariuszId
+  nameWithType: NoweZadanie.PrzypisanyWolontariuszId
+  fullName: Schronisko.Core.Domena.NoweZadanie.PrzypisanyWolontariuszId
+  type: Property
+  source:
+    remote:
+      path: src/Schronisko.Core/Domena/Modele.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: PrzypisanyWolontariuszId
+    path: ../src/Schronisko.Core/Domena/Modele.cs
+    startLine: 53
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Domena
+  syntax:
+    content: public int? PrzypisanyWolontariuszId { get; init; }
+    parameters: []
+    return:
+      type: System.Nullable{System.Int32}
+    content.vb: Public Property PrzypisanyWolontariuszId As Integer?
+  overload: Schronisko.Core.Domena.NoweZadanie.PrzypisanyWolontariuszId*
+- uid: Schronisko.Core.Domena.NoweZadanie.Typ
+  commentId: P:Schronisko.Core.Domena.NoweZadanie.Typ
+  id: Typ
+  parent: Schronisko.Core.Domena.NoweZadanie
+  langs:
+  - csharp
+  - vb
+  name: Typ
+  nameWithType: NoweZadanie.Typ
+  fullName: Schronisko.Core.Domena.NoweZadanie.Typ
+  type: Property
+  source:
+    remote:
+      path: src/Schronisko.Core/Domena/Modele.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: Typ
+    path: ../src/Schronisko.Core/Domena/Modele.cs
+    startLine: 53
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Domena
+  syntax:
+    content: public TypZadania Typ { get; init; }
+    parameters: []
+    return:
+      type: Schronisko.Core.Domena.TypZadania
+    content.vb: Public Property Typ As TypZadania
+  overload: Schronisko.Core.Domena.NoweZadanie.Typ*
+- uid: Schronisko.Core.Domena.NoweZadanie.TerminPlanowany
+  commentId: P:Schronisko.Core.Domena.NoweZadanie.TerminPlanowany
+  id: TerminPlanowany
+  parent: Schronisko.Core.Domena.NoweZadanie
+  langs:
+  - csharp
+  - vb
+  name: TerminPlanowany
+  nameWithType: NoweZadanie.TerminPlanowany
+  fullName: Schronisko.Core.Domena.NoweZadanie.TerminPlanowany
+  type: Property
+  source:
+    remote:
+      path: src/Schronisko.Core/Domena/Modele.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: TerminPlanowany
+    path: ../src/Schronisko.Core/Domena/Modele.cs
+    startLine: 53
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Domena
+  syntax:
+    content: public DateTime TerminPlanowany { get; init; }
+    parameters: []
+    return:
+      type: System.DateTime
+    content.vb: Public Property TerminPlanowany As Date
+  overload: Schronisko.Core.Domena.NoweZadanie.TerminPlanowany*
+- uid: Schronisko.Core.Domena.NoweZadanie.Notatka
+  commentId: P:Schronisko.Core.Domena.NoweZadanie.Notatka
+  id: Notatka
+  parent: Schronisko.Core.Domena.NoweZadanie
+  langs:
+  - csharp
+  - vb
+  name: Notatka
+  nameWithType: NoweZadanie.Notatka
+  fullName: Schronisko.Core.Domena.NoweZadanie.Notatka
+  type: Property
+  source:
+    remote:
+      path: src/Schronisko.Core/Domena/Modele.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: Notatka
+    path: ../src/Schronisko.Core/Domena/Modele.cs
+    startLine: 53
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Domena
+  syntax:
+    content: public string? Notatka { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Notatka As String
+  overload: Schronisko.Core.Domena.NoweZadanie.Notatka*
+references:
+- uid: Schronisko.Core.Domena
+  commentId: N:Schronisko.Core.Domena
+  name: Schronisko.Core.Domena
+  nameWithType: Schronisko.Core.Domena
+  fullName: Schronisko.Core.Domena
+  spec.csharp:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Domena
+    name: Domena
+  spec.vb:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Domena
+    name: Domena
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IEquatable{Schronisko.Core.Domena.NoweZadanie}
+  commentId: T:System.IEquatable{Schronisko.Core.Domena.NoweZadanie}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<NoweZadanie>
+  nameWithType: IEquatable<NoweZadanie>
+  fullName: System.IEquatable<Schronisko.Core.Domena.NoweZadanie>
+  nameWithType.vb: IEquatable(Of NoweZadanie)
+  fullName.vb: System.IEquatable(Of Schronisko.Core.Domena.NoweZadanie)
+  name.vb: IEquatable(Of NoweZadanie)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: Schronisko.Core.Domena.NoweZadanie
+    name: NoweZadanie
+    href: Schronisko.Core.Domena.NoweZadanie.html
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Schronisko.Core.Domena.NoweZadanie
+    name: NoweZadanie
+    href: Schronisko.Core.Domena.NoweZadanie.html
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Schronisko.Core.Domena.NoweZadanie.#ctor*
+  commentId: Overload:Schronisko.Core.Domena.NoweZadanie.#ctor
+  href: Schronisko.Core.Domena.NoweZadanie.html#Schronisko_Core_Domena_NoweZadanie__ctor_System_Int32_System_Nullable_System_Int32__Schronisko_Core_Domena_TypZadania_System_DateTime_System_String_
+  name: NoweZadanie
+  nameWithType: NoweZadanie.NoweZadanie
+  fullName: Schronisko.Core.Domena.NoweZadanie.NoweZadanie
+  nameWithType.vb: NoweZadanie.New
+  fullName.vb: Schronisko.Core.Domena.NoweZadanie.New
+  name.vb: New
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Nullable{System.Int32}
+  commentId: T:System.Nullable{System.Int32}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int?
+  nameWithType: int?
+  fullName: int?
+  nameWithType.vb: Integer?
+  fullName.vb: Integer?
+  name.vb: Integer?
+  spec.csharp:
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: '?'
+  spec.vb:
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: '?'
+- uid: Schronisko.Core.Domena.TypZadania
+  commentId: T:Schronisko.Core.Domena.TypZadania
+  parent: Schronisko.Core.Domena
+  href: Schronisko.Core.Domena.TypZadania.html
+  name: TypZadania
+  nameWithType: TypZadania
+  fullName: Schronisko.Core.Domena.TypZadania
+- uid: System.DateTime
+  commentId: T:System.DateTime
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.datetime
+  name: DateTime
+  nameWithType: DateTime
+  fullName: System.DateTime
+  nameWithType.vb: Date
+  fullName.vb: Date
+  name.vb: Date
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Schronisko.Core.Domena.NoweZadanie.IdZwierzecia*
+  commentId: Overload:Schronisko.Core.Domena.NoweZadanie.IdZwierzecia
+  href: Schronisko.Core.Domena.NoweZadanie.html#Schronisko_Core_Domena_NoweZadanie_IdZwierzecia
+  name: IdZwierzecia
+  nameWithType: NoweZadanie.IdZwierzecia
+  fullName: Schronisko.Core.Domena.NoweZadanie.IdZwierzecia
+- uid: Schronisko.Core.Domena.NoweZadanie.PrzypisanyWolontariuszId*
+  commentId: Overload:Schronisko.Core.Domena.NoweZadanie.PrzypisanyWolontariuszId
+  href: Schronisko.Core.Domena.NoweZadanie.html#Schronisko_Core_Domena_NoweZadanie_PrzypisanyWolontariuszId
+  name: PrzypisanyWolontariuszId
+  nameWithType: NoweZadanie.PrzypisanyWolontariuszId
+  fullName: Schronisko.Core.Domena.NoweZadanie.PrzypisanyWolontariuszId
+- uid: Schronisko.Core.Domena.NoweZadanie.Typ*
+  commentId: Overload:Schronisko.Core.Domena.NoweZadanie.Typ
+  href: Schronisko.Core.Domena.NoweZadanie.html#Schronisko_Core_Domena_NoweZadanie_Typ
+  name: Typ
+  nameWithType: NoweZadanie.Typ
+  fullName: Schronisko.Core.Domena.NoweZadanie.Typ
+- uid: Schronisko.Core.Domena.NoweZadanie.TerminPlanowany*
+  commentId: Overload:Schronisko.Core.Domena.NoweZadanie.TerminPlanowany
+  href: Schronisko.Core.Domena.NoweZadanie.html#Schronisko_Core_Domena_NoweZadanie_TerminPlanowany
+  name: TerminPlanowany
+  nameWithType: NoweZadanie.TerminPlanowany
+  fullName: Schronisko.Core.Domena.NoweZadanie.TerminPlanowany
+- uid: Schronisko.Core.Domena.NoweZadanie.Notatka*
+  commentId: Overload:Schronisko.Core.Domena.NoweZadanie.Notatka
+  href: Schronisko.Core.Domena.NoweZadanie.html#Schronisko_Core_Domena_NoweZadanie_Notatka
+  name: Notatka
+  nameWithType: NoweZadanie.Notatka
+  fullName: Schronisko.Core.Domena.NoweZadanie.Notatka

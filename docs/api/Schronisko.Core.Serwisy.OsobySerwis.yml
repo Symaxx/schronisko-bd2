@@ -1,0 +1,964 @@
+### YamlMime:ManagedReference
+items:
+- uid: Schronisko.Core.Serwisy.OsobySerwis
+  commentId: T:Schronisko.Core.Serwisy.OsobySerwis
+  id: OsobySerwis
+  parent: Schronisko.Core.Serwisy
+  children:
+  - Schronisko.Core.Serwisy.OsobySerwis.#ctor(Schronisko.Core.Abstrakcje.IOsobaRepozytorium,Schronisko.Core.Bezpieczenstwo.IHaszerKodu,Schronisko.Core.Bezpieczenstwo.ISesja)
+  - Schronisko.Core.Serwisy.OsobySerwis.AnonimizujAsync(System.Int32,System.Threading.CancellationToken)
+  - Schronisko.Core.Serwisy.OsobySerwis.MaksDlugoscKodu
+  - Schronisko.Core.Serwisy.OsobySerwis.MinDlugoscKodu
+  - Schronisko.Core.Serwisy.OsobySerwis.PobierzWolontariuszyAsync(System.Threading.CancellationToken)
+  - Schronisko.Core.Serwisy.OsobySerwis.PobierzWszystkieAsync(System.Threading.CancellationToken)
+  - Schronisko.Core.Serwisy.OsobySerwis.PrzyjmijAsync(Schronisko.Core.Domena.DaneOsoby,System.String,System.Threading.CancellationToken)
+  - Schronisko.Core.Serwisy.OsobySerwis.UstawAktywnoscAsync(System.Int32,System.Boolean,System.Threading.CancellationToken)
+  - Schronisko.Core.Serwisy.OsobySerwis.ZmienAsync(System.Int32,Schronisko.Core.Domena.DaneOsoby,System.Threading.CancellationToken)
+  langs:
+  - csharp
+  - vb
+  name: OsobySerwis
+  nameWithType: OsobySerwis
+  fullName: Schronisko.Core.Serwisy.OsobySerwis
+  type: Class
+  source:
+    remote:
+      path: src/Schronisko.Core/Serwisy/OsobySerwis.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: OsobySerwis
+    path: ../src/Schronisko.Core/Serwisy/OsobySerwis.cs
+    startLine: 10
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Serwisy
+  summary: >-
+    PU03 i zarządzanie kontami: przyjęcie, edycja, zwolnienie oraz anonimizacja (RODO).
+
+    Numer karty trafia do bazy wyłącznie jako hasz (wymaganie N10), a dane kontaktowe widzi tylko kierownik (N09).
+  example: []
+  syntax:
+    content: public sealed class OsobySerwis
+    content.vb: Public NotInheritable Class OsobySerwis
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: Schronisko.Core.Serwisy.OsobySerwis.#ctor(Schronisko.Core.Abstrakcje.IOsobaRepozytorium,Schronisko.Core.Bezpieczenstwo.IHaszerKodu,Schronisko.Core.Bezpieczenstwo.ISesja)
+  commentId: M:Schronisko.Core.Serwisy.OsobySerwis.#ctor(Schronisko.Core.Abstrakcje.IOsobaRepozytorium,Schronisko.Core.Bezpieczenstwo.IHaszerKodu,Schronisko.Core.Bezpieczenstwo.ISesja)
+  id: '#ctor(Schronisko.Core.Abstrakcje.IOsobaRepozytorium,Schronisko.Core.Bezpieczenstwo.IHaszerKodu,Schronisko.Core.Bezpieczenstwo.ISesja)'
+  parent: Schronisko.Core.Serwisy.OsobySerwis
+  langs:
+  - csharp
+  - vb
+  name: OsobySerwis(IOsobaRepozytorium, IHaszerKodu, ISesja)
+  nameWithType: OsobySerwis.OsobySerwis(IOsobaRepozytorium, IHaszerKodu, ISesja)
+  fullName: Schronisko.Core.Serwisy.OsobySerwis.OsobySerwis(Schronisko.Core.Abstrakcje.IOsobaRepozytorium, Schronisko.Core.Bezpieczenstwo.IHaszerKodu, Schronisko.Core.Bezpieczenstwo.ISesja)
+  type: Constructor
+  source:
+    remote:
+      path: src/Schronisko.Core/Serwisy/OsobySerwis.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: .ctor
+    path: ../src/Schronisko.Core/Serwisy/OsobySerwis.cs
+    startLine: 10
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Serwisy
+  summary: >-
+    PU03 i zarządzanie kontami: przyjęcie, edycja, zwolnienie oraz anonimizacja (RODO).
+
+    Numer karty trafia do bazy wyłącznie jako hasz (wymaganie N10), a dane kontaktowe widzi tylko kierownik (N09).
+  example: []
+  syntax:
+    content: public OsobySerwis(IOsobaRepozytorium repo, IHaszerKodu haszer, ISesja sesja)
+    parameters:
+    - id: repo
+      type: Schronisko.Core.Abstrakcje.IOsobaRepozytorium
+    - id: haszer
+      type: Schronisko.Core.Bezpieczenstwo.IHaszerKodu
+    - id: sesja
+      type: Schronisko.Core.Bezpieczenstwo.ISesja
+    content.vb: Public Sub New(repo As IOsobaRepozytorium, haszer As IHaszerKodu, sesja As ISesja)
+  overload: Schronisko.Core.Serwisy.OsobySerwis.#ctor*
+  nameWithType.vb: OsobySerwis.New(IOsobaRepozytorium, IHaszerKodu, ISesja)
+  fullName.vb: Schronisko.Core.Serwisy.OsobySerwis.New(Schronisko.Core.Abstrakcje.IOsobaRepozytorium, Schronisko.Core.Bezpieczenstwo.IHaszerKodu, Schronisko.Core.Bezpieczenstwo.ISesja)
+  name.vb: New(IOsobaRepozytorium, IHaszerKodu, ISesja)
+- uid: Schronisko.Core.Serwisy.OsobySerwis.MinDlugoscKodu
+  commentId: F:Schronisko.Core.Serwisy.OsobySerwis.MinDlugoscKodu
+  id: MinDlugoscKodu
+  parent: Schronisko.Core.Serwisy.OsobySerwis
+  langs:
+  - csharp
+  - vb
+  name: MinDlugoscKodu
+  nameWithType: OsobySerwis.MinDlugoscKodu
+  fullName: Schronisko.Core.Serwisy.OsobySerwis.MinDlugoscKodu
+  type: Field
+  source:
+    remote:
+      path: src/Schronisko.Core/Serwisy/OsobySerwis.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: MinDlugoscKodu
+    path: ../src/Schronisko.Core/Serwisy/OsobySerwis.cs
+    startLine: 12
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Serwisy
+  syntax:
+    content: public const int MinDlugoscKodu = 6
+    return:
+      type: System.Int32
+    content.vb: Public Const MinDlugoscKodu As Integer = 6
+- uid: Schronisko.Core.Serwisy.OsobySerwis.MaksDlugoscKodu
+  commentId: F:Schronisko.Core.Serwisy.OsobySerwis.MaksDlugoscKodu
+  id: MaksDlugoscKodu
+  parent: Schronisko.Core.Serwisy.OsobySerwis
+  langs:
+  - csharp
+  - vb
+  name: MaksDlugoscKodu
+  nameWithType: OsobySerwis.MaksDlugoscKodu
+  fullName: Schronisko.Core.Serwisy.OsobySerwis.MaksDlugoscKodu
+  type: Field
+  source:
+    remote:
+      path: src/Schronisko.Core/Serwisy/OsobySerwis.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: MaksDlugoscKodu
+    path: ../src/Schronisko.Core/Serwisy/OsobySerwis.cs
+    startLine: 13
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Serwisy
+  syntax:
+    content: public const int MaksDlugoscKodu = 64
+    return:
+      type: System.Int32
+    content.vb: Public Const MaksDlugoscKodu As Integer = 64
+- uid: Schronisko.Core.Serwisy.OsobySerwis.PobierzWolontariuszyAsync(System.Threading.CancellationToken)
+  commentId: M:Schronisko.Core.Serwisy.OsobySerwis.PobierzWolontariuszyAsync(System.Threading.CancellationToken)
+  id: PobierzWolontariuszyAsync(System.Threading.CancellationToken)
+  parent: Schronisko.Core.Serwisy.OsobySerwis
+  langs:
+  - csharp
+  - vb
+  name: PobierzWolontariuszyAsync(CancellationToken)
+  nameWithType: OsobySerwis.PobierzWolontariuszyAsync(CancellationToken)
+  fullName: Schronisko.Core.Serwisy.OsobySerwis.PobierzWolontariuszyAsync(System.Threading.CancellationToken)
+  type: Method
+  source:
+    remote:
+      path: src/Schronisko.Core/Serwisy/OsobySerwis.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: PobierzWolontariuszyAsync
+    path: ../src/Schronisko.Core/Serwisy/OsobySerwis.cs
+    startLine: 19
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Serwisy
+  summary: Lista wolontariuszy do przypisywania zadań – bez danych kontaktowych.
+  example: []
+  syntax:
+    content: public Task<IReadOnlyList<OsobaInfo>> PobierzWolontariuszyAsync(CancellationToken ct = default)
+    parameters:
+    - id: ct
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.Collections.Generic.IReadOnlyList{Schronisko.Core.Domena.OsobaInfo}}
+    content.vb: Public Function PobierzWolontariuszyAsync(ct As CancellationToken = Nothing) As Task(Of IReadOnlyList(Of OsobaInfo))
+  overload: Schronisko.Core.Serwisy.OsobySerwis.PobierzWolontariuszyAsync*
+- uid: Schronisko.Core.Serwisy.OsobySerwis.PobierzWszystkieAsync(System.Threading.CancellationToken)
+  commentId: M:Schronisko.Core.Serwisy.OsobySerwis.PobierzWszystkieAsync(System.Threading.CancellationToken)
+  id: PobierzWszystkieAsync(System.Threading.CancellationToken)
+  parent: Schronisko.Core.Serwisy.OsobySerwis
+  langs:
+  - csharp
+  - vb
+  name: PobierzWszystkieAsync(CancellationToken)
+  nameWithType: OsobySerwis.PobierzWszystkieAsync(CancellationToken)
+  fullName: Schronisko.Core.Serwisy.OsobySerwis.PobierzWszystkieAsync(System.Threading.CancellationToken)
+  type: Method
+  source:
+    remote:
+      path: src/Schronisko.Core/Serwisy/OsobySerwis.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: PobierzWszystkieAsync
+    path: ../src/Schronisko.Core/Serwisy/OsobySerwis.cs
+    startLine: 25
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Serwisy
+  syntax:
+    content: public Task<IReadOnlyList<OsobaInfo>> PobierzWszystkieAsync(CancellationToken ct = default)
+    parameters:
+    - id: ct
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.Collections.Generic.IReadOnlyList{Schronisko.Core.Domena.OsobaInfo}}
+    content.vb: Public Function PobierzWszystkieAsync(ct As CancellationToken = Nothing) As Task(Of IReadOnlyList(Of OsobaInfo))
+  overload: Schronisko.Core.Serwisy.OsobySerwis.PobierzWszystkieAsync*
+- uid: Schronisko.Core.Serwisy.OsobySerwis.PrzyjmijAsync(Schronisko.Core.Domena.DaneOsoby,System.String,System.Threading.CancellationToken)
+  commentId: M:Schronisko.Core.Serwisy.OsobySerwis.PrzyjmijAsync(Schronisko.Core.Domena.DaneOsoby,System.String,System.Threading.CancellationToken)
+  id: PrzyjmijAsync(Schronisko.Core.Domena.DaneOsoby,System.String,System.Threading.CancellationToken)
+  parent: Schronisko.Core.Serwisy.OsobySerwis
+  langs:
+  - csharp
+  - vb
+  name: PrzyjmijAsync(DaneOsoby, string?, CancellationToken)
+  nameWithType: OsobySerwis.PrzyjmijAsync(DaneOsoby, string?, CancellationToken)
+  fullName: Schronisko.Core.Serwisy.OsobySerwis.PrzyjmijAsync(Schronisko.Core.Domena.DaneOsoby, string?, System.Threading.CancellationToken)
+  type: Method
+  source:
+    remote:
+      path: src/Schronisko.Core/Serwisy/OsobySerwis.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: PrzyjmijAsync
+    path: ../src/Schronisko.Core/Serwisy/OsobySerwis.cs
+    startLine: 31
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Serwisy
+  syntax:
+    content: public Task<int> PrzyjmijAsync(DaneOsoby dane, string? kodKarty, CancellationToken ct = default)
+    parameters:
+    - id: dane
+      type: Schronisko.Core.Domena.DaneOsoby
+    - id: kodKarty
+      type: System.String
+    - id: ct
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.Int32}
+    content.vb: Public Function PrzyjmijAsync(dane As DaneOsoby, kodKarty As String, ct As CancellationToken = Nothing) As Task(Of Integer)
+  overload: Schronisko.Core.Serwisy.OsobySerwis.PrzyjmijAsync*
+  nameWithType.vb: OsobySerwis.PrzyjmijAsync(DaneOsoby, String, CancellationToken)
+  fullName.vb: Schronisko.Core.Serwisy.OsobySerwis.PrzyjmijAsync(Schronisko.Core.Domena.DaneOsoby, String, System.Threading.CancellationToken)
+  name.vb: PrzyjmijAsync(DaneOsoby, String, CancellationToken)
+- uid: Schronisko.Core.Serwisy.OsobySerwis.ZmienAsync(System.Int32,Schronisko.Core.Domena.DaneOsoby,System.Threading.CancellationToken)
+  commentId: M:Schronisko.Core.Serwisy.OsobySerwis.ZmienAsync(System.Int32,Schronisko.Core.Domena.DaneOsoby,System.Threading.CancellationToken)
+  id: ZmienAsync(System.Int32,Schronisko.Core.Domena.DaneOsoby,System.Threading.CancellationToken)
+  parent: Schronisko.Core.Serwisy.OsobySerwis
+  langs:
+  - csharp
+  - vb
+  name: ZmienAsync(int, DaneOsoby, CancellationToken)
+  nameWithType: OsobySerwis.ZmienAsync(int, DaneOsoby, CancellationToken)
+  fullName: Schronisko.Core.Serwisy.OsobySerwis.ZmienAsync(int, Schronisko.Core.Domena.DaneOsoby, System.Threading.CancellationToken)
+  type: Method
+  source:
+    remote:
+      path: src/Schronisko.Core/Serwisy/OsobySerwis.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: ZmienAsync
+    path: ../src/Schronisko.Core/Serwisy/OsobySerwis.cs
+    startLine: 45
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Serwisy
+  syntax:
+    content: public Task ZmienAsync(int id, DaneOsoby dane, CancellationToken ct = default)
+    parameters:
+    - id: id
+      type: System.Int32
+    - id: dane
+      type: Schronisko.Core.Domena.DaneOsoby
+    - id: ct
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function ZmienAsync(id As Integer, dane As DaneOsoby, ct As CancellationToken = Nothing) As Task
+  overload: Schronisko.Core.Serwisy.OsobySerwis.ZmienAsync*
+  nameWithType.vb: OsobySerwis.ZmienAsync(Integer, DaneOsoby, CancellationToken)
+  fullName.vb: Schronisko.Core.Serwisy.OsobySerwis.ZmienAsync(Integer, Schronisko.Core.Domena.DaneOsoby, System.Threading.CancellationToken)
+  name.vb: ZmienAsync(Integer, DaneOsoby, CancellationToken)
+- uid: Schronisko.Core.Serwisy.OsobySerwis.UstawAktywnoscAsync(System.Int32,System.Boolean,System.Threading.CancellationToken)
+  commentId: M:Schronisko.Core.Serwisy.OsobySerwis.UstawAktywnoscAsync(System.Int32,System.Boolean,System.Threading.CancellationToken)
+  id: UstawAktywnoscAsync(System.Int32,System.Boolean,System.Threading.CancellationToken)
+  parent: Schronisko.Core.Serwisy.OsobySerwis
+  langs:
+  - csharp
+  - vb
+  name: UstawAktywnoscAsync(int, bool, CancellationToken)
+  nameWithType: OsobySerwis.UstawAktywnoscAsync(int, bool, CancellationToken)
+  fullName: Schronisko.Core.Serwisy.OsobySerwis.UstawAktywnoscAsync(int, bool, System.Threading.CancellationToken)
+  type: Method
+  source:
+    remote:
+      path: src/Schronisko.Core/Serwisy/OsobySerwis.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: UstawAktywnoscAsync
+    path: ../src/Schronisko.Core/Serwisy/OsobySerwis.cs
+    startLine: 54
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Serwisy
+  summary: Zwolnienie (aktywna = false) lub ponowne zatrudnienie (aktywna = true).
+  example: []
+  syntax:
+    content: public Task UstawAktywnoscAsync(int id, bool aktywna, CancellationToken ct = default)
+    parameters:
+    - id: id
+      type: System.Int32
+    - id: aktywna
+      type: System.Boolean
+    - id: ct
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function UstawAktywnoscAsync(id As Integer, aktywna As Boolean, ct As CancellationToken = Nothing) As Task
+  overload: Schronisko.Core.Serwisy.OsobySerwis.UstawAktywnoscAsync*
+  nameWithType.vb: OsobySerwis.UstawAktywnoscAsync(Integer, Boolean, CancellationToken)
+  fullName.vb: Schronisko.Core.Serwisy.OsobySerwis.UstawAktywnoscAsync(Integer, Boolean, System.Threading.CancellationToken)
+  name.vb: UstawAktywnoscAsync(Integer, Boolean, CancellationToken)
+- uid: Schronisko.Core.Serwisy.OsobySerwis.AnonimizujAsync(System.Int32,System.Threading.CancellationToken)
+  commentId: M:Schronisko.Core.Serwisy.OsobySerwis.AnonimizujAsync(System.Int32,System.Threading.CancellationToken)
+  id: AnonimizujAsync(System.Int32,System.Threading.CancellationToken)
+  parent: Schronisko.Core.Serwisy.OsobySerwis
+  langs:
+  - csharp
+  - vb
+  name: AnonimizujAsync(int, CancellationToken)
+  nameWithType: OsobySerwis.AnonimizujAsync(int, CancellationToken)
+  fullName: Schronisko.Core.Serwisy.OsobySerwis.AnonimizujAsync(int, System.Threading.CancellationToken)
+  type: Method
+  source:
+    remote:
+      path: src/Schronisko.Core/Serwisy/OsobySerwis.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: AnonimizujAsync
+    path: ../src/Schronisko.Core/Serwisy/OsobySerwis.cs
+    startLine: 63
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Serwisy
+  syntax:
+    content: public Task AnonimizujAsync(int id, CancellationToken ct = default)
+    parameters:
+    - id: id
+      type: System.Int32
+    - id: ct
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function AnonimizujAsync(id As Integer, ct As CancellationToken = Nothing) As Task
+  overload: Schronisko.Core.Serwisy.OsobySerwis.AnonimizujAsync*
+  nameWithType.vb: OsobySerwis.AnonimizujAsync(Integer, CancellationToken)
+  fullName.vb: Schronisko.Core.Serwisy.OsobySerwis.AnonimizujAsync(Integer, System.Threading.CancellationToken)
+  name.vb: AnonimizujAsync(Integer, CancellationToken)
+references:
+- uid: Schronisko.Core.Serwisy
+  commentId: N:Schronisko.Core.Serwisy
+  name: Schronisko.Core.Serwisy
+  nameWithType: Schronisko.Core.Serwisy
+  fullName: Schronisko.Core.Serwisy
+  spec.csharp:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Serwisy
+    name: Serwisy
+  spec.vb:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Serwisy
+    name: Serwisy
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Schronisko.Core.Serwisy.OsobySerwis.#ctor*
+  commentId: Overload:Schronisko.Core.Serwisy.OsobySerwis.#ctor
+  href: Schronisko.Core.Serwisy.OsobySerwis.html#Schronisko_Core_Serwisy_OsobySerwis__ctor_Schronisko_Core_Abstrakcje_IOsobaRepozytorium_Schronisko_Core_Bezpieczenstwo_IHaszerKodu_Schronisko_Core_Bezpieczenstwo_ISesja_
+  name: OsobySerwis
+  nameWithType: OsobySerwis.OsobySerwis
+  fullName: Schronisko.Core.Serwisy.OsobySerwis.OsobySerwis
+  nameWithType.vb: OsobySerwis.New
+  fullName.vb: Schronisko.Core.Serwisy.OsobySerwis.New
+  name.vb: New
+- uid: Schronisko.Core.Abstrakcje.IOsobaRepozytorium
+  commentId: T:Schronisko.Core.Abstrakcje.IOsobaRepozytorium
+  parent: Schronisko.Core.Abstrakcje
+  href: Schronisko.Core.Abstrakcje.IOsobaRepozytorium.html
+  name: IOsobaRepozytorium
+  nameWithType: IOsobaRepozytorium
+  fullName: Schronisko.Core.Abstrakcje.IOsobaRepozytorium
+- uid: Schronisko.Core.Bezpieczenstwo.IHaszerKodu
+  commentId: T:Schronisko.Core.Bezpieczenstwo.IHaszerKodu
+  parent: Schronisko.Core.Bezpieczenstwo
+  href: Schronisko.Core.Bezpieczenstwo.IHaszerKodu.html
+  name: IHaszerKodu
+  nameWithType: IHaszerKodu
+  fullName: Schronisko.Core.Bezpieczenstwo.IHaszerKodu
+- uid: Schronisko.Core.Bezpieczenstwo.ISesja
+  commentId: T:Schronisko.Core.Bezpieczenstwo.ISesja
+  parent: Schronisko.Core.Bezpieczenstwo
+  href: Schronisko.Core.Bezpieczenstwo.ISesja.html
+  name: ISesja
+  nameWithType: ISesja
+  fullName: Schronisko.Core.Bezpieczenstwo.ISesja
+- uid: Schronisko.Core.Abstrakcje
+  commentId: N:Schronisko.Core.Abstrakcje
+  name: Schronisko.Core.Abstrakcje
+  nameWithType: Schronisko.Core.Abstrakcje
+  fullName: Schronisko.Core.Abstrakcje
+  spec.csharp:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Abstrakcje
+    name: Abstrakcje
+  spec.vb:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Abstrakcje
+    name: Abstrakcje
+- uid: Schronisko.Core.Bezpieczenstwo
+  commentId: N:Schronisko.Core.Bezpieczenstwo
+  name: Schronisko.Core.Bezpieczenstwo
+  nameWithType: Schronisko.Core.Bezpieczenstwo
+  fullName: Schronisko.Core.Bezpieczenstwo
+  spec.csharp:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Bezpieczenstwo
+    name: Bezpieczenstwo
+  spec.vb:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Bezpieczenstwo
+    name: Bezpieczenstwo
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: Schronisko.Core.Serwisy.OsobySerwis.PobierzWolontariuszyAsync*
+  commentId: Overload:Schronisko.Core.Serwisy.OsobySerwis.PobierzWolontariuszyAsync
+  href: Schronisko.Core.Serwisy.OsobySerwis.html#Schronisko_Core_Serwisy_OsobySerwis_PobierzWolontariuszyAsync_System_Threading_CancellationToken_
+  name: PobierzWolontariuszyAsync
+  nameWithType: OsobySerwis.PobierzWolontariuszyAsync
+  fullName: Schronisko.Core.Serwisy.OsobySerwis.PobierzWolontariuszyAsync
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading.Tasks.Task{System.Collections.Generic.IReadOnlyList{Schronisko.Core.Domena.OsobaInfo}}
+  commentId: T:System.Threading.Tasks.Task{System.Collections.Generic.IReadOnlyList{Schronisko.Core.Domena.OsobaInfo}}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<IReadOnlyList<OsobaInfo>>
+  nameWithType: Task<IReadOnlyList<OsobaInfo>>
+  fullName: System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Schronisko.Core.Domena.OsobaInfo>>
+  nameWithType.vb: Task(Of IReadOnlyList(Of OsobaInfo))
+  fullName.vb: System.Threading.Tasks.Task(Of System.Collections.Generic.IReadOnlyList(Of Schronisko.Core.Domena.OsobaInfo))
+  name.vb: Task(Of IReadOnlyList(Of OsobaInfo))
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - uid: Schronisko.Core.Domena.OsobaInfo
+    name: OsobaInfo
+    href: Schronisko.Core.Domena.OsobaInfo.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Schronisko.Core.Domena.OsobaInfo
+    name: OsobaInfo
+    href: Schronisko.Core.Domena.OsobaInfo.html
+  - name: )
+  - name: )
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: Schronisko.Core.Serwisy.OsobySerwis.PobierzWszystkieAsync*
+  commentId: Overload:Schronisko.Core.Serwisy.OsobySerwis.PobierzWszystkieAsync
+  href: Schronisko.Core.Serwisy.OsobySerwis.html#Schronisko_Core_Serwisy_OsobySerwis_PobierzWszystkieAsync_System_Threading_CancellationToken_
+  name: PobierzWszystkieAsync
+  nameWithType: OsobySerwis.PobierzWszystkieAsync
+  fullName: Schronisko.Core.Serwisy.OsobySerwis.PobierzWszystkieAsync
+- uid: Schronisko.Core.Serwisy.OsobySerwis.PrzyjmijAsync*
+  commentId: Overload:Schronisko.Core.Serwisy.OsobySerwis.PrzyjmijAsync
+  href: Schronisko.Core.Serwisy.OsobySerwis.html#Schronisko_Core_Serwisy_OsobySerwis_PrzyjmijAsync_Schronisko_Core_Domena_DaneOsoby_System_String_System_Threading_CancellationToken_
+  name: PrzyjmijAsync
+  nameWithType: OsobySerwis.PrzyjmijAsync
+  fullName: Schronisko.Core.Serwisy.OsobySerwis.PrzyjmijAsync
+- uid: Schronisko.Core.Domena.DaneOsoby
+  commentId: T:Schronisko.Core.Domena.DaneOsoby
+  parent: Schronisko.Core.Domena
+  href: Schronisko.Core.Domena.DaneOsoby.html
+  name: DaneOsoby
+  nameWithType: DaneOsoby
+  fullName: Schronisko.Core.Domena.DaneOsoby
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Threading.Tasks.Task{System.Int32}
+  commentId: T:System.Threading.Tasks.Task{System.Int32}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<int>
+  nameWithType: Task<int>
+  fullName: System.Threading.Tasks.Task<int>
+  nameWithType.vb: Task(Of Integer)
+  fullName.vb: System.Threading.Tasks.Task(Of Integer)
+  name.vb: Task(Of Integer)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: )
+- uid: Schronisko.Core.Domena
+  commentId: N:Schronisko.Core.Domena
+  name: Schronisko.Core.Domena
+  nameWithType: Schronisko.Core.Domena
+  fullName: Schronisko.Core.Domena
+  spec.csharp:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Domena
+    name: Domena
+  spec.vb:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Domena
+    name: Domena
+- uid: Schronisko.Core.Serwisy.OsobySerwis.ZmienAsync*
+  commentId: Overload:Schronisko.Core.Serwisy.OsobySerwis.ZmienAsync
+  href: Schronisko.Core.Serwisy.OsobySerwis.html#Schronisko_Core_Serwisy_OsobySerwis_ZmienAsync_System_Int32_Schronisko_Core_Domena_DaneOsoby_System_Threading_CancellationToken_
+  name: ZmienAsync
+  nameWithType: OsobySerwis.ZmienAsync
+  fullName: Schronisko.Core.Serwisy.OsobySerwis.ZmienAsync
+- uid: System.Threading.Tasks.Task
+  commentId: T:System.Threading.Tasks.Task
+  parent: System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task
+  name: Task
+  nameWithType: Task
+  fullName: System.Threading.Tasks.Task
+- uid: Schronisko.Core.Serwisy.OsobySerwis.UstawAktywnoscAsync*
+  commentId: Overload:Schronisko.Core.Serwisy.OsobySerwis.UstawAktywnoscAsync
+  href: Schronisko.Core.Serwisy.OsobySerwis.html#Schronisko_Core_Serwisy_OsobySerwis_UstawAktywnoscAsync_System_Int32_System_Boolean_System_Threading_CancellationToken_
+  name: UstawAktywnoscAsync
+  nameWithType: OsobySerwis.UstawAktywnoscAsync
+  fullName: Schronisko.Core.Serwisy.OsobySerwis.UstawAktywnoscAsync
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: Schronisko.Core.Serwisy.OsobySerwis.AnonimizujAsync*
+  commentId: Overload:Schronisko.Core.Serwisy.OsobySerwis.AnonimizujAsync
+  href: Schronisko.Core.Serwisy.OsobySerwis.html#Schronisko_Core_Serwisy_OsobySerwis_AnonimizujAsync_System_Int32_System_Threading_CancellationToken_
+  name: AnonimizujAsync
+  nameWithType: OsobySerwis.AnonimizujAsync
+  fullName: Schronisko.Core.Serwisy.OsobySerwis.AnonimizujAsync

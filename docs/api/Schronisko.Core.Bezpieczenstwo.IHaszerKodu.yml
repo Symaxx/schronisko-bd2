@@ -1,0 +1,113 @@
+### YamlMime:ManagedReference
+items:
+- uid: Schronisko.Core.Bezpieczenstwo.IHaszerKodu
+  commentId: T:Schronisko.Core.Bezpieczenstwo.IHaszerKodu
+  id: IHaszerKodu
+  parent: Schronisko.Core.Bezpieczenstwo
+  children:
+  - Schronisko.Core.Bezpieczenstwo.IHaszerKodu.Zahaszuj(System.String)
+  langs:
+  - csharp
+  - vb
+  name: IHaszerKodu
+  nameWithType: IHaszerKodu
+  fullName: Schronisko.Core.Bezpieczenstwo.IHaszerKodu
+  type: Interface
+  source:
+    remote:
+      path: src/Schronisko.Core/Bezpieczenstwo/HaszerKodu.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: IHaszerKodu
+    path: ../src/Schronisko.Core/Bezpieczenstwo/HaszerKodu.cs
+    startLine: 5
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Bezpieczenstwo
+  syntax:
+    content: public interface IHaszerKodu
+    content.vb: Public Interface IHaszerKodu
+  derivedClasses:
+  - Schronisko.Core.Bezpieczenstwo.Sha256HaszerKodu
+- uid: Schronisko.Core.Bezpieczenstwo.IHaszerKodu.Zahaszuj(System.String)
+  commentId: M:Schronisko.Core.Bezpieczenstwo.IHaszerKodu.Zahaszuj(System.String)
+  id: Zahaszuj(System.String)
+  parent: Schronisko.Core.Bezpieczenstwo.IHaszerKodu
+  langs:
+  - csharp
+  - vb
+  name: Zahaszuj(string)
+  nameWithType: IHaszerKodu.Zahaszuj(string)
+  fullName: Schronisko.Core.Bezpieczenstwo.IHaszerKodu.Zahaszuj(string)
+  type: Method
+  source:
+    remote:
+      path: src/Schronisko.Core/Bezpieczenstwo/HaszerKodu.cs
+      branch: app
+      repo: https://github.com/Symaxx/schronisko-bd2.git
+    id: Zahaszuj
+    path: ../src/Schronisko.Core/Bezpieczenstwo/HaszerKodu.cs
+    startLine: 7
+  assemblies:
+  - Schronisko.Core
+  namespace: Schronisko.Core.Bezpieczenstwo
+  syntax:
+    content: string Zahaszuj(string kod)
+    parameters:
+    - id: kod
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Function Zahaszuj(kod As String) As String
+  overload: Schronisko.Core.Bezpieczenstwo.IHaszerKodu.Zahaszuj*
+  nameWithType.vb: IHaszerKodu.Zahaszuj(String)
+  fullName.vb: Schronisko.Core.Bezpieczenstwo.IHaszerKodu.Zahaszuj(String)
+  name.vb: Zahaszuj(String)
+references:
+- uid: Schronisko.Core.Bezpieczenstwo
+  commentId: N:Schronisko.Core.Bezpieczenstwo
+  name: Schronisko.Core.Bezpieczenstwo
+  nameWithType: Schronisko.Core.Bezpieczenstwo
+  fullName: Schronisko.Core.Bezpieczenstwo
+  spec.csharp:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Bezpieczenstwo
+    name: Bezpieczenstwo
+  spec.vb:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Bezpieczenstwo
+    name: Bezpieczenstwo
+- uid: Schronisko.Core.Bezpieczenstwo.IHaszerKodu.Zahaszuj*
+  commentId: Overload:Schronisko.Core.Bezpieczenstwo.IHaszerKodu.Zahaszuj
+  href: Schronisko.Core.Bezpieczenstwo.IHaszerKodu.html#Schronisko_Core_Bezpieczenstwo_IHaszerKodu_Zahaszuj_System_String_
+  name: Zahaszuj
+  nameWithType: IHaszerKodu.Zahaszuj
+  fullName: Schronisko.Core.Bezpieczenstwo.IHaszerKodu.Zahaszuj
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System

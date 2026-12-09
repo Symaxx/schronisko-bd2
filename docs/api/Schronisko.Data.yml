@@ -1,0 +1,91 @@
+### YamlMime:ManagedReference
+items:
+- uid: Schronisko.Data
+  commentId: N:Schronisko.Data
+  id: Schronisko.Data
+  children:
+  - Schronisko.Data.IPolaczenieFactory
+  - Schronisko.Data.OsobaRepozytorium
+  - Schronisko.Data.RepozytoriumBazowe
+  - Schronisko.Data.SqlPolaczenieFactory
+  - Schronisko.Data.WizytaRepozytorium
+  - Schronisko.Data.ZadanieRepozytorium
+  - Schronisko.Data.ZasobRepozytorium
+  - Schronisko.Data.ZwierzeRepozytorium
+  langs:
+  - csharp
+  - vb
+  name: Schronisko.Data
+  nameWithType: Schronisko.Data
+  fullName: Schronisko.Data
+  type: Namespace
+  assemblies:
+  - Schronisko.Data
+references:
+- uid: Schronisko.Data.OsobaRepozytorium
+  commentId: T:Schronisko.Data.OsobaRepozytorium
+  href: Schronisko.Data.OsobaRepozytorium.html
+  name: OsobaRepozytorium
+  nameWithType: OsobaRepozytorium
+  fullName: Schronisko.Data.OsobaRepozytorium
+- uid: Schronisko.Data.IPolaczenieFactory
+  commentId: T:Schronisko.Data.IPolaczenieFactory
+  parent: Schronisko.Data
+  href: Schronisko.Data.IPolaczenieFactory.html
+  name: IPolaczenieFactory
+  nameWithType: IPolaczenieFactory
+  fullName: Schronisko.Data.IPolaczenieFactory
+- uid: Schronisko.Data.SqlPolaczenieFactory
+  commentId: T:Schronisko.Data.SqlPolaczenieFactory
+  href: Schronisko.Data.SqlPolaczenieFactory.html
+  name: SqlPolaczenieFactory
+  nameWithType: SqlPolaczenieFactory
+  fullName: Schronisko.Data.SqlPolaczenieFactory
+- uid: Schronisko.Data.RepozytoriumBazowe
+  commentId: T:Schronisko.Data.RepozytoriumBazowe
+  parent: Schronisko.Data
+  href: Schronisko.Data.RepozytoriumBazowe.html
+  name: RepozytoriumBazowe
+  nameWithType: RepozytoriumBazowe
+  fullName: Schronisko.Data.RepozytoriumBazowe
+- uid: Schronisko.Data.WizytaRepozytorium
+  commentId: T:Schronisko.Data.WizytaRepozytorium
+  href: Schronisko.Data.WizytaRepozytorium.html
+  name: WizytaRepozytorium
+  nameWithType: WizytaRepozytorium
+  fullName: Schronisko.Data.WizytaRepozytorium
+- uid: Schronisko.Data.ZadanieRepozytorium
+  commentId: T:Schronisko.Data.ZadanieRepozytorium
+  href: Schronisko.Data.ZadanieRepozytorium.html
+  name: ZadanieRepozytorium
+  nameWithType: ZadanieRepozytorium
+  fullName: Schronisko.Data.ZadanieRepozytorium
+- uid: Schronisko.Data.ZasobRepozytorium
+  commentId: T:Schronisko.Data.ZasobRepozytorium
+  href: Schronisko.Data.ZasobRepozytorium.html
+  name: ZasobRepozytorium
+  nameWithType: ZasobRepozytorium
+  fullName: Schronisko.Data.ZasobRepozytorium
+- uid: Schronisko.Data.ZwierzeRepozytorium
+  commentId: T:Schronisko.Data.ZwierzeRepozytorium
+  href: Schronisko.Data.ZwierzeRepozytorium.html
+  name: ZwierzeRepozytorium
+  nameWithType: ZwierzeRepozytorium
+  fullName: Schronisko.Data.ZwierzeRepozytorium
+- uid: Schronisko.Data
+  commentId: N:Schronisko.Data
+  name: Schronisko.Data
+  nameWithType: Schronisko.Data
+  fullName: Schronisko.Data
+  spec.csharp:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Data
+    name: Data
+  spec.vb:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Data
+    name: Data

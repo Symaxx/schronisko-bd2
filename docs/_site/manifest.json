@@ -1,0 +1,901 @@
+{
+  "docfx_version": "2.82.0+313077c44426d596596696a799f0d672bf347920",
+  "source_base_path": "C:/Users/milan/Documents/studia/sem5/BD2/docs",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Abstrakcje.IOsobaRepozytorium.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Abstrakcje.IOsobaRepozytorium.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Abstrakcje.IOsobaRepozytorium",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Abstrakcje.IWizytaRepozytorium.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Abstrakcje.IWizytaRepozytorium.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Abstrakcje.IWizytaRepozytorium",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Abstrakcje.IZadanieRepozytorium.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Abstrakcje.IZadanieRepozytorium.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Abstrakcje.IZadanieRepozytorium",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Abstrakcje.IZasobRepozytorium.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Abstrakcje.IZasobRepozytorium.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Abstrakcje.IZasobRepozytorium",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Abstrakcje.IZegar.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Abstrakcje.IZegar.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Abstrakcje.IZegar",
+      "Summary": "<p sourcefile=\"api/Schronisko.Core.Abstrakcje.IZegar.yml\" sourcestartlinenumber=\"1\">Abstrakcja czasu – pozwala deterministycznie testować reguły zależne od daty.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Abstrakcje.IZwierzeRepozytorium.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Abstrakcje.IZwierzeRepozytorium.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Abstrakcje.IZwierzeRepozytorium",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Abstrakcje.SystemowyZegar.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Abstrakcje.SystemowyZegar.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Abstrakcje.SystemowyZegar",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Abstrakcje.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Abstrakcje.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Abstrakcje",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Bezpieczenstwo.IHaszerKodu.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Bezpieczenstwo.IHaszerKodu.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Bezpieczenstwo.IHaszerKodu",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Bezpieczenstwo.ISesja.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Bezpieczenstwo.ISesja.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Bezpieczenstwo.ISesja",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Bezpieczenstwo.PolitykaUprawnien.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Bezpieczenstwo.PolitykaUprawnien.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Bezpieczenstwo.PolitykaUprawnien",
+      "Summary": "<p sourcefile=\"api/Schronisko.Core.Bezpieczenstwo.PolitykaUprawnien.yml\" sourcestartlinenumber=\"1\">Jedyne miejsce definiujące, co wolno której roli (wymaganie N08 z opisu świata):\nkierownik – dane pracowników i wolontariuszy; pracownik – zwierzęta, wizyty, harmonogram, zasoby;\nwolontariusz – tylko wpisy o czynnościach i dane potrzebne do ich wykonania.\nKierownik dodatkowo ma wgląd (tylko odczyt) w dane schroniska.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Bezpieczenstwo.Sesja.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Bezpieczenstwo.Sesja.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Bezpieczenstwo.Sesja",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Bezpieczenstwo.Sha256HaszerKodu.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Bezpieczenstwo.Sha256HaszerKodu.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Bezpieczenstwo.Sha256HaszerKodu",
+      "Summary": "<p sourcefile=\"api/Schronisko.Core.Bezpieczenstwo.Sha256HaszerKodu.yml\" sourcestartlinenumber=\"1\">SHA-256 z kodu karty (UTF-8) zapisany jako HEX wielkimi literami – identycznie jak\nCONVERT(VARCHAR(64), HASHBYTES('SHA2_256', '...'), 2) w SQL Server.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Bezpieczenstwo.Uprawnienie.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Bezpieczenstwo.Uprawnienie.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Bezpieczenstwo.Uprawnienie",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Bezpieczenstwo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Bezpieczenstwo.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Bezpieczenstwo",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.BladBazyDanychException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.BladBazyDanychException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.BladBazyDanychException",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.BrakUprawnienException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.BrakUprawnienException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.BrakUprawnienException",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.DaneOsoby.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.DaneOsoby.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.DaneOsoby",
+      "Summary": "<p sourcefile=\"api/Schronisko.Core.Domena.DaneOsoby.yml\" sourcestartlinenumber=\"1\">Dane osoby edytowalne przez kierownika (bez numeru karty).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.DaneZasobu.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.DaneZasobu.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.DaneZasobu",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.DaneZwierzecia.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.DaneZwierzecia.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.DaneZwierzecia",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.FiltrZadan.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.FiltrZadan.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.FiltrZadan",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.FiltrZasobow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.FiltrZasobow.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.FiltrZasobow",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.FiltrZwierzat.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.FiltrZwierzat.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.FiltrZwierzat",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.Gatunek.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.Gatunek.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.Gatunek",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.KategoriaZasobu.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.KategoriaZasobu.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.KategoriaZasobu",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.KonfliktDanychException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.KonfliktDanychException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.KonfliktDanychException",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.NieZnalezionoException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.NieZnalezionoException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.NieZnalezionoException",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.NieudaneLogowanieException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.NieudaneLogowanieException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.NieudaneLogowanieException",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.NowaWizyta.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.NowaWizyta.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.NowaWizyta",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.NoweZadanie.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.NoweZadanie.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.NoweZadanie",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.OsobaInfo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.OsobaInfo.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.OsobaInfo",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.Rola.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.Rola.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.Rola",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.SchroniskoException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.SchroniskoException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.SchroniskoException",
+      "Summary": "<p sourcefile=\"api/Schronisko.Core.Domena.SchroniskoException.yml\" sourcestartlinenumber=\"1\">Bazowy wyjątek &quot;oczekiwany&quot; – jego komunikat można pokazać użytkownikowi.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.StatusZwierzecia.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.StatusZwierzecia.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.StatusZwierzecia",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.TypZadania.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.TypZadania.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.TypZadania",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.Uzytkownik.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.Uzytkownik.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.Uzytkownik",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.WalidacjaException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.WalidacjaException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.WalidacjaException",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.Wizyta.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.Wizyta.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.Wizyta",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.Zadanie.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.Zadanie.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.Zadanie",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.Zasob.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.Zasob.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.Zasob",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.Zwierze.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.Zwierze.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena.Zwierze",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Domena.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Domena.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Domena",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Serwisy.OsobySerwis.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Serwisy.OsobySerwis.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Serwisy.OsobySerwis",
+      "Summary": "<p sourcefile=\"api/Schronisko.Core.Serwisy.OsobySerwis.yml\" sourcestartlinenumber=\"1\">PU03 i zarządzanie kontami: przyjęcie, edycja, zwolnienie oraz anonimizacja (RODO).\nNumer karty trafia do bazy wyłącznie jako hasz (wymaganie N10), a dane kontaktowe widzi tylko kierownik (N09).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Serwisy.UwierzytelnianieSerwis.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Serwisy.UwierzytelnianieSerwis.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Serwisy.UwierzytelnianieSerwis",
+      "Summary": "<p sourcefile=\"api/Schronisko.Core.Serwisy.UwierzytelnianieSerwis.yml\" sourcestartlinenumber=\"1\">Logowanie kodem karty. Po 5 błędnych próbach terminal blokuje się na 30 s.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Serwisy.WizytaSerwis.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Serwisy.WizytaSerwis.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Serwisy.WizytaSerwis",
+      "Summary": "<p sourcefile=\"api/Schronisko.Core.Serwisy.WizytaSerwis.yml\" sourcestartlinenumber=\"1\">UC-02: planowanie i odnotowywanie wizyt medycznych.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Serwisy.ZadanieSerwis.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Serwisy.ZadanieSerwis.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Serwisy.ZadanieSerwis",
+      "Summary": "<p sourcefile=\"api/Schronisko.Core.Serwisy.ZadanieSerwis.yml\" sourcestartlinenumber=\"1\">PU01: harmonogram karmienia i sprzątania oraz wpisy o wykonanych czynnościach.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Serwisy.ZasobSerwis.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Serwisy.ZasobSerwis.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Serwisy.ZasobSerwis",
+      "Summary": "<p sourcefile=\"api/Schronisko.Core.Serwisy.ZasobSerwis.yml\" sourcestartlinenumber=\"1\">Karma, zabawki, środki higieniczne: wprowadzanie, aktualizacja i sprawdzanie stanu.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Serwisy.ZwierzeSerwis.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Serwisy.ZwierzeSerwis.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Serwisy.ZwierzeSerwis",
+      "Summary": "<p sourcefile=\"api/Schronisko.Core.Serwisy.ZwierzeSerwis.yml\" sourcestartlinenumber=\"1\">Przyjęcie i oddanie zwierzęcia, edycja kartoteki, wyszukiwanie.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Core.Serwisy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Core.Serwisy.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Core.Serwisy",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Data.IPolaczenieFactory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Data.IPolaczenieFactory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Data.IPolaczenieFactory",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Data.OsobaRepozytorium.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Data.OsobaRepozytorium.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Data.OsobaRepozytorium",
+      "Summary": "<p sourcefile=\"api/Schronisko.Data.OsobaRepozytorium.yml\" sourcestartlinenumber=\"1\">Zmiany danych osób idą wyłącznie przez procedury składowane (patrz sql/app.sql).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Data.RepozytoriumBazowe.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Data.RepozytoriumBazowe.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Data.RepozytoriumBazowe",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Data.SqlPolaczenieFactory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Data.SqlPolaczenieFactory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Data.SqlPolaczenieFactory",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Data.WizytaRepozytorium.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Data.WizytaRepozytorium.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Data.WizytaRepozytorium",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Data.ZadanieRepozytorium.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Data.ZadanieRepozytorium.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Data.ZadanieRepozytorium",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Data.ZasobRepozytorium.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Data.ZasobRepozytorium.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Data.ZasobRepozytorium",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Data.ZwierzeRepozytorium.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Data.ZwierzeRepozytorium.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Data.ZwierzeRepozytorium",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Schronisko.Data.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Schronisko.Data.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Schronisko.Data",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

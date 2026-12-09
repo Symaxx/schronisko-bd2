@@ -1,0 +1,182 @@
+### YamlMime:TableOfContent
+items:
+- uid: Schronisko.Core.Abstrakcje
+  name: Schronisko.Core.Abstrakcje
+  type: Namespace
+  items:
+  - uid: Schronisko.Core.Abstrakcje.IOsobaRepozytorium
+    name: IOsobaRepozytorium
+    type: Interface
+  - uid: Schronisko.Core.Abstrakcje.IWizytaRepozytorium
+    name: IWizytaRepozytorium
+    type: Interface
+  - uid: Schronisko.Core.Abstrakcje.IZadanieRepozytorium
+    name: IZadanieRepozytorium
+    type: Interface
+  - uid: Schronisko.Core.Abstrakcje.IZasobRepozytorium
+    name: IZasobRepozytorium
+    type: Interface
+  - uid: Schronisko.Core.Abstrakcje.IZegar
+    name: IZegar
+    type: Interface
+  - uid: Schronisko.Core.Abstrakcje.IZwierzeRepozytorium
+    name: IZwierzeRepozytorium
+    type: Interface
+  - uid: Schronisko.Core.Abstrakcje.SystemowyZegar
+    name: SystemowyZegar
+    type: Class
+- uid: Schronisko.Core.Bezpieczenstwo
+  name: Schronisko.Core.Bezpieczenstwo
+  type: Namespace
+  items:
+  - uid: Schronisko.Core.Bezpieczenstwo.IHaszerKodu
+    name: IHaszerKodu
+    type: Interface
+  - uid: Schronisko.Core.Bezpieczenstwo.ISesja
+    name: ISesja
+    type: Interface
+  - uid: Schronisko.Core.Bezpieczenstwo.PolitykaUprawnien
+    name: PolitykaUprawnien
+    type: Class
+  - uid: Schronisko.Core.Bezpieczenstwo.Sesja
+    name: Sesja
+    type: Class
+  - uid: Schronisko.Core.Bezpieczenstwo.Sha256HaszerKodu
+    name: Sha256HaszerKodu
+    type: Class
+  - uid: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+    name: Uprawnienie
+    type: Enum
+- uid: Schronisko.Core.Domena
+  name: Schronisko.Core.Domena
+  type: Namespace
+  items:
+  - uid: Schronisko.Core.Domena.BladBazyDanychException
+    name: BladBazyDanychException
+    type: Class
+  - uid: Schronisko.Core.Domena.BrakUprawnienException
+    name: BrakUprawnienException
+    type: Class
+  - uid: Schronisko.Core.Domena.DaneOsoby
+    name: DaneOsoby
+    type: Class
+  - uid: Schronisko.Core.Domena.DaneZasobu
+    name: DaneZasobu
+    type: Class
+  - uid: Schronisko.Core.Domena.DaneZwierzecia
+    name: DaneZwierzecia
+    type: Class
+  - uid: Schronisko.Core.Domena.FiltrZadan
+    name: FiltrZadan
+    type: Class
+  - uid: Schronisko.Core.Domena.FiltrZasobow
+    name: FiltrZasobow
+    type: Class
+  - uid: Schronisko.Core.Domena.FiltrZwierzat
+    name: FiltrZwierzat
+    type: Class
+  - uid: Schronisko.Core.Domena.Gatunek
+    name: Gatunek
+    type: Enum
+  - uid: Schronisko.Core.Domena.KategoriaZasobu
+    name: KategoriaZasobu
+    type: Enum
+  - uid: Schronisko.Core.Domena.KonfliktDanychException
+    name: KonfliktDanychException
+    type: Class
+  - uid: Schronisko.Core.Domena.NieudaneLogowanieException
+    name: NieudaneLogowanieException
+    type: Class
+  - uid: Schronisko.Core.Domena.NieZnalezionoException
+    name: NieZnalezionoException
+    type: Class
+  - uid: Schronisko.Core.Domena.NowaWizyta
+    name: NowaWizyta
+    type: Class
+  - uid: Schronisko.Core.Domena.NoweZadanie
+    name: NoweZadanie
+    type: Class
+  - uid: Schronisko.Core.Domena.OsobaInfo
+    name: OsobaInfo
+    type: Class
+  - uid: Schronisko.Core.Domena.Rola
+    name: Rola
+    type: Enum
+  - uid: Schronisko.Core.Domena.SchroniskoException
+    name: SchroniskoException
+    type: Class
+  - uid: Schronisko.Core.Domena.StatusZwierzecia
+    name: StatusZwierzecia
+    type: Class
+  - uid: Schronisko.Core.Domena.TypZadania
+    name: TypZadania
+    type: Enum
+  - uid: Schronisko.Core.Domena.Uzytkownik
+    name: Uzytkownik
+    type: Class
+  - uid: Schronisko.Core.Domena.WalidacjaException
+    name: WalidacjaException
+    type: Class
+  - uid: Schronisko.Core.Domena.Wizyta
+    name: Wizyta
+    type: Class
+  - uid: Schronisko.Core.Domena.Zadanie
+    name: Zadanie
+    type: Class
+  - uid: Schronisko.Core.Domena.Zasob
+    name: Zasob
+    type: Class
+  - uid: Schronisko.Core.Domena.Zwierze
+    name: Zwierze
+    type: Class
+- uid: Schronisko.Core.Serwisy
+  name: Schronisko.Core.Serwisy
+  type: Namespace
+  items:
+  - uid: Schronisko.Core.Serwisy.OsobySerwis
+    name: OsobySerwis
+    type: Class
+  - uid: Schronisko.Core.Serwisy.UwierzytelnianieSerwis
+    name: UwierzytelnianieSerwis
+    type: Class
+  - uid: Schronisko.Core.Serwisy.WizytaSerwis
+    name: WizytaSerwis
+    type: Class
+  - uid: Schronisko.Core.Serwisy.ZadanieSerwis
+    name: ZadanieSerwis
+    type: Class
+  - uid: Schronisko.Core.Serwisy.ZasobSerwis
+    name: ZasobSerwis
+    type: Class
+  - uid: Schronisko.Core.Serwisy.ZwierzeSerwis
+    name: ZwierzeSerwis
+    type: Class
+- uid: Schronisko.Data
+  name: Schronisko.Data
+  type: Namespace
+  items:
+  - uid: Schronisko.Data.IPolaczenieFactory
+    name: IPolaczenieFactory
+    type: Interface
+  - uid: Schronisko.Data.OsobaRepozytorium
+    name: OsobaRepozytorium
+    type: Class
+  - uid: Schronisko.Data.RepozytoriumBazowe
+    name: RepozytoriumBazowe
+    type: Class
+  - uid: Schronisko.Data.SqlPolaczenieFactory
+    name: SqlPolaczenieFactory
+    type: Class
+  - uid: Schronisko.Data.WizytaRepozytorium
+    name: WizytaRepozytorium
+    type: Class
+  - uid: Schronisko.Data.ZadanieRepozytorium
+    name: ZadanieRepozytorium
+    type: Class
+  - uid: Schronisko.Data.ZasobRepozytorium
+    name: ZasobRepozytorium
+    type: Class
+  - uid: Schronisko.Data.ZwierzeRepozytorium
+    name: ZwierzeRepozytorium
+    type: Class
+memberLayout: SamePage

@@ -1,0 +1,5 @@
+{
+  "ConnectionStrings": {
+    "Schronisko": "Server=127.0.0.1,1433;Database=schronisko;User Id=app_schronisko;Password=TU_WSTAW_APP_DB_PASSWORD;Encrypt=True;TrustServerCertificate=True;Connect Timeout=10"
+  }
+}

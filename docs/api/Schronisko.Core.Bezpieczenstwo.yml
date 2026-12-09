@@ -1,0 +1,84 @@
+### YamlMime:ManagedReference
+items:
+- uid: Schronisko.Core.Bezpieczenstwo
+  commentId: N:Schronisko.Core.Bezpieczenstwo
+  id: Schronisko.Core.Bezpieczenstwo
+  children:
+  - Schronisko.Core.Bezpieczenstwo.IHaszerKodu
+  - Schronisko.Core.Bezpieczenstwo.ISesja
+  - Schronisko.Core.Bezpieczenstwo.PolitykaUprawnien
+  - Schronisko.Core.Bezpieczenstwo.Sesja
+  - Schronisko.Core.Bezpieczenstwo.Sha256HaszerKodu
+  - Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  langs:
+  - csharp
+  - vb
+  name: Schronisko.Core.Bezpieczenstwo
+  nameWithType: Schronisko.Core.Bezpieczenstwo
+  fullName: Schronisko.Core.Bezpieczenstwo
+  type: Namespace
+  assemblies:
+  - Schronisko.Core
+references:
+- uid: Schronisko.Core.Bezpieczenstwo.IHaszerKodu
+  commentId: T:Schronisko.Core.Bezpieczenstwo.IHaszerKodu
+  parent: Schronisko.Core.Bezpieczenstwo
+  href: Schronisko.Core.Bezpieczenstwo.IHaszerKodu.html
+  name: IHaszerKodu
+  nameWithType: IHaszerKodu
+  fullName: Schronisko.Core.Bezpieczenstwo.IHaszerKodu
+- uid: Schronisko.Core.Bezpieczenstwo.Sha256HaszerKodu
+  commentId: T:Schronisko.Core.Bezpieczenstwo.Sha256HaszerKodu
+  href: Schronisko.Core.Bezpieczenstwo.Sha256HaszerKodu.html
+  name: Sha256HaszerKodu
+  nameWithType: Sha256HaszerKodu
+  fullName: Schronisko.Core.Bezpieczenstwo.Sha256HaszerKodu
+- uid: Schronisko.Core.Bezpieczenstwo.ISesja
+  commentId: T:Schronisko.Core.Bezpieczenstwo.ISesja
+  parent: Schronisko.Core.Bezpieczenstwo
+  href: Schronisko.Core.Bezpieczenstwo.ISesja.html
+  name: ISesja
+  nameWithType: ISesja
+  fullName: Schronisko.Core.Bezpieczenstwo.ISesja
+- uid: Schronisko.Core.Bezpieczenstwo.Sesja
+  commentId: T:Schronisko.Core.Bezpieczenstwo.Sesja
+  href: Schronisko.Core.Bezpieczenstwo.Sesja.html
+  name: Sesja
+  nameWithType: Sesja
+  fullName: Schronisko.Core.Bezpieczenstwo.Sesja
+- uid: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  commentId: T:Schronisko.Core.Bezpieczenstwo.Uprawnienie
+  parent: Schronisko.Core.Bezpieczenstwo
+  href: Schronisko.Core.Bezpieczenstwo.Uprawnienie.html
+  name: Uprawnienie
+  nameWithType: Uprawnienie
+  fullName: Schronisko.Core.Bezpieczenstwo.Uprawnienie
+- uid: Schronisko.Core.Bezpieczenstwo.PolitykaUprawnien
+  commentId: T:Schronisko.Core.Bezpieczenstwo.PolitykaUprawnien
+  href: Schronisko.Core.Bezpieczenstwo.PolitykaUprawnien.html
+  name: PolitykaUprawnien
+  nameWithType: PolitykaUprawnien
+  fullName: Schronisko.Core.Bezpieczenstwo.PolitykaUprawnien
+- uid: Schronisko.Core.Bezpieczenstwo
+  commentId: N:Schronisko.Core.Bezpieczenstwo
+  name: Schronisko.Core.Bezpieczenstwo
+  nameWithType: Schronisko.Core.Bezpieczenstwo
+  fullName: Schronisko.Core.Bezpieczenstwo
+  spec.csharp:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Bezpieczenstwo
+    name: Bezpieczenstwo
+  spec.vb:
+  - uid: Schronisko
+    name: Schronisko
+  - name: .
+  - uid: Schronisko.Core
+    name: Core
+  - name: .
+  - uid: Schronisko.Core.Bezpieczenstwo
+    name: Bezpieczenstwo
