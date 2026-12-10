@@ -20,11 +20,11 @@ run() {
 }
 
 case "${1:-setup}" in
-    setup) run init.sql; run security.sql; run data.sql ;;
+    setup) run init.sql; run security.sql; run data.sql; run app.sql ;;
     test)  run test.sql ;;
     test_use_case) run test_use_case.sql ;;
     reset) run reset.sql ;;
     query) shift; "$SQLCMD" -S localhost -U sa -P "$MSSQL_SA_PASSWORD" -C -I -d schronisko -Q "$*" ;;
-    all)   run reset.sql; run init.sql; run security.sql; run data.sql; run test.sql ;;
-    *)     echo "Nieznana komenda: $1 (setup | test | reset | all | query)"; exit 1 ;;
+    all)   run reset.sql; run init.sql; run security.sql; run data.sql; run app.sql; run test.sql; run test_use_case.sql ;;
+    *)     echo "Nieznana komenda: $1 (setup | test | test_use_case | reset | all | query)"; exit 1 ;;
 esac
